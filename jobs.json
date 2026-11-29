@@ -1,7 +1,58 @@
 {
-  "updated": "2026-11-29T14:52:20Z",
-  "count": 516,
+  "updated": "2026-11-29T23:37:47Z",
+  "count": 500,
   "roles": [
+    {
+      "id": "Teamtailor-8810116",
+      "title": "UX Researcher Industrial Maintenance",
+      "company": "Nordic Investin Group",
+      "location": "Vasteras, Sweden",
+      "region": "Europe",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://jobs.nordicinvestin.se/jobs/8810116-ux-researcher-industrial-maintenance",
+      "source": "Teamtailor",
+      "postedAt": "2026-11-28T11:39:02+01:00"
+    },
+    {
+      "id": "Workday-thomsonreuters.wd5.myworkdayjobs.com/job/United-States-of-America-Eagan-Minnesota/Senior-UX-Researcher_JREQ204349",
+      "title": "Senior UX Researcher",
+      "company": "Thomson Reuters",
+      "location": "",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Senior-UX-Researcher_JREQ204349-1",
+      "source": "Workday",
+      "postedAt": "2026-11-28T00:00:00+00:00"
+    },
+    {
+      "id": "Eures-MTAwMDEtMTAwNDA4MjY2OS1TIDE",
+      "title": "Design Quality Usability Engineer II (m/w/d) (Qualitätsingenieur/in)",
+      "company": "Jotec Gmbh",
+      "location": "DE (DE143)",
+      "region": "Europe",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTAwMDEtMTAwNDA4MjY2OS1TIDE?lang=en",
+      "source": "Eures",
+      "postedAt": "2026-11-27T23:05:30.378000"
+    },
     {
       "id": "Smartrecruiters-744000164011159",
       "title": "UX Researcher Senior (H/F)",
@@ -71,6 +122,40 @@
       "postedAt": "2026-11-27T00:00:00+00:00"
     },
     {
+      "id": "Workday-iqvia.wd1.myworkdayjobs.com/job/Wayne-PA-United-States-of-America/Senior-UX-Researcher---Design--Remote-_R1572749",
+      "title": "Senior UX Researcher & Design (Remote)",
+      "company": "Iqvia",
+      "location": "Wayne, PA, United States of America",
+      "region": "US",
+      "state": "PA",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Wayne-PA-United-States-of-America/Senior-UX-Researcher---Design--Remote-_R1572749",
+      "source": "Workday",
+      "postedAt": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-onehealthineers.wd3.myworkdayjobs.com/job/SRV-LE/Usability-Engineer--On-site-_R-31561",
+      "title": "Usability Engineer (On-site)",
+      "company": "Onehealthineers",
+      "location": "SRV LE",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://onehealthineers.wd3.myworkdayjobs.com/shsjb/job/SRV-LE/Usability-Engineer--On-site-_R-31561-1",
+      "source": "Workday",
+      "postedAt": "2026-11-27T00:00:00+00:00"
+    },
+    {
       "id": "Zoho Recruit-383123000207927298",
       "title": "RQ00846 - UX Researcher - Senior",
       "company": "Maarut",
@@ -85,6 +170,23 @@
       "salary": "",
       "url": "https://maarutinc.zohorecruit.com/jobs/Careers/383123000207927298",
       "source": "Zoho Recruit",
+      "postedAt": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12580846",
+      "title": "RQ00846 - UX Researcher - Senior",
+      "company": "Maarut Inc.",
+      "location": "Toronto, ON, CAN",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/rq00846-ux-researcher-senior/12580846",
+      "source": "Builtin",
       "postedAt": "2026-11-27T00:00:00+00:00"
     },
     {
@@ -103,23 +205,6 @@
       "url": "https://www.mycareersfuture.gov.sg/job/design/ux-researcher-kyndryl-835fc0f27cbc2a02f0775473791f40b0",
       "source": "Mycareersfuture",
       "postedAt": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "Bundesagentur-10001-1004082669-S",
-      "title": "Design Quality Usability Engineer II (m/w/d)",
-      "company": "Jotec Gmbh",
-      "location": "72379 Hechingen, Baden Wuerttemberg, Deutschland",
-      "region": "Europe",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004082669-S",
-      "source": "Bundesagentur",
-      "postedAt": "2026-11-27T00:00:00"
     },
     {
       "id": "Eures-MTAwMDEtMTAwNDA3NTc2MS1TIDE",
@@ -207,23 +292,6 @@
       "postedAt": "2026-11-26T04:38:08.592000+00:00"
     },
     {
-      "id": "Welcometothejungle-9e724e42-8db7-4a9e-a28b-4691cce00e00",
-      "title": "User Researcher",
-      "company": "Methods",
-      "location": "Manchester, United Kingdom",
-      "region": "UK & Ireland",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://www.welcometothejungle.com/en/companies/geRv8s/jobs/user-researcher_manchester_yfro2p3w",
-      "source": "Welcometothejungle",
-      "postedAt": "2026-11-26T00:13:44+00:00"
-    },
-    {
       "id": "Welcometothejungle-19b87a92-b48c-47f8-8cf0-1179e1b62bff",
       "title": "Senior User Researcher",
       "company": "Methods",
@@ -255,6 +323,23 @@
       "salary": "",
       "url": "https://careers.siemens-healthineers.com/global/en/job/R-31561",
       "source": "Phenom",
+      "postedAt": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12509494",
+      "title": "Senior User Researcher",
+      "company": "Transform UK",
+      "location": "London, Greater London, England, GBR; Manchester, Greater Manchester, England, GBR",
+      "region": "UK & Ireland",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/senior-user-researcher/12509494",
+      "source": "Builtin",
       "postedAt": "2026-11-26T00:00:00+00:00"
     },
     {
@@ -547,6 +632,40 @@
       "postedAt": "2026-11-25T00:00:00+00:00"
     },
     {
+      "id": "Builtin-12469047",
+      "title": "Senior UX Researcher",
+      "company": "Landmark Information Group",
+      "location": "UK",
+      "region": "US",
+      "state": "Remote",
+      "locationType": "remote",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/senior-ux-researcher/12469047",
+      "source": "Builtin",
+      "postedAt": "2026-11-25T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-9050216",
+      "title": "Senior CX/UX Researcher (AI-First Innovation for Tax & Accounting) – Hybrid  R0056376",
+      "company": "Wolters Kluwer",
+      "location": "Kennesaw, GA, USA",
+      "region": "US",
+      "state": "GA",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "AI"
+      ],
+      "salary": "$86k to $149k",
+      "url": "https://builtin.com/job/senior-cx-ux-researcher-ai-first-innovation-tax-accounting-hybrid-r0056376/9050216",
+      "source": "Builtin",
+      "postedAt": "2026-11-25T00:00:00+00:00"
+    },
+    {
       "id": "Mycareersfuture-e9bf424a4970e4117a9dbfa067c058e8",
       "title": "UX Researcher and Service Designer",
       "company": "User Experience Researchers Pte. Ltd.",
@@ -683,6 +802,23 @@
       "postedAt": "2026-11-24T00:00:00+00:00"
     },
     {
+      "id": "Workday-regeneron.wd1.myworkdayjobs.com/job/RENSS---TECH-VALLEY/Director-Human-Factors---Sustaining-Engineering_R49091",
+      "title": "Director Human Factors & Sustaining Engineering",
+      "company": "Regeneron",
+      "location": "2 Locations",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://regeneron.wd1.myworkdayjobs.com/careers/job/RENSS---TECH-VALLEY/Director-Human-Factors---Sustaining-Engineering_R49091",
+      "source": "Workday",
+      "postedAt": "2026-11-24T00:00:00+00:00"
+    },
+    {
       "id": "Workday-wk.wd3.myworkdayjobs.com/job/USA---Kennesaw-GA/Senior-CX-UX-Researcher--AI-First-Innovation-for-Tax---Accounting----Hybrid--R0056376_R0056376",
       "title": "Senior CX/UX Researcher (AI-First Innovation for Tax & Accounting) – Hybrid  R0056376",
       "company": "WK",
@@ -731,6 +867,40 @@
       "salary": "",
       "url": "https://thermerapp.zohorecruit.in/jobs/Careers/189941000001080001",
       "source": "Zoho Recruit",
+      "postedAt": "2026-11-24T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12451652",
+      "title": "Staff User Experience Researcher",
+      "company": "Ancestry",
+      "location": "USA",
+      "region": "US",
+      "state": "Remote",
+      "locationType": "remote",
+      "seniority": "staff",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "$128k to $152k",
+      "url": "https://builtin.com/job/staff-user-experience-researcher/12451652",
+      "source": "Builtin",
+      "postedAt": "2026-11-24T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12435891",
+      "title": "Senior Forward Deployed Design Researcher - Evinova (Remote)",
+      "company": "Astrazeneca Plc",
+      "location": "United States",
+      "region": "US",
+      "state": "Remote",
+      "locationType": "remote",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "$163k to $244k",
+      "url": "https://builtin.com/job/senior-forward-deployed-design-researcher-evinova/12435891",
+      "source": "Builtin",
       "postedAt": "2026-11-24T00:00:00+00:00"
     },
     {
@@ -870,6 +1040,23 @@
       "postedAt": "2026-11-23T00:00:00+00:00"
     },
     {
+      "id": "Builtin-12421668",
+      "title": "Quantitative User Researcher & Behavioral Insights Lead",
+      "company": "Ukg",
+      "location": "Atlanta, GA, USA; Lowell, MA, USA; Sunrise, FL, USA",
+      "region": "US",
+      "state": "GA",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Quantitative"
+      ],
+      "salary": "$150k to $214k",
+      "url": "https://builtin.com/job/quantitative-user-researcher-behavioral-insights-lead/12421668",
+      "source": "Builtin",
+      "postedAt": "2026-11-23T00:00:00+00:00"
+    },
+    {
       "id": "Jobberman-gh-1142784",
       "title": "Senior Design Researcher - User Science",
       "company": "Canonical",
@@ -936,6 +1123,57 @@
       "url": "https://careers.united.com/us/en/job/DEN00006966",
       "source": "Phenom",
       "postedAt": "2026-11-22T06:00:00+00:00"
+    },
+    {
+      "id": "Workday-fiserv.wd5.myworkdayjobs.com/job/New-York-New-York/Senior-UX-Researcher_R-10401136",
+      "title": "Principal User Experience (UX) Researcher",
+      "company": "There's A Reason Why Fiserv",
+      "location": "New York, New York",
+      "region": "US",
+      "state": "NY",
+      "locationType": "onsite",
+      "seniority": "staff",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://fiserv.wd5.myworkdayjobs.com/ext/job/New-York-New-York/Senior-UX-Researcher_R-10401136",
+      "source": "Workday",
+      "postedAt": "2026-11-21T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/User-Experience--UX--Researcher_JR_00147949",
+      "title": "User Experience (UX) Researcher",
+      "company": "Rabobank",
+      "location": "Utrecht Croeselaan 18",
+      "region": "Europe",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/User-Experience--UX--Researcher_JR_00147949",
+      "source": "Workday",
+      "postedAt": "2026-11-21T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12390932",
+      "title": "Senior User Experience Researcher",
+      "company": "Oscar Health",
+      "location": "Boston, MA, USA",
+      "region": "US",
+      "state": "MA",
+      "locationType": "remote",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "$164k to $215k",
+      "url": "https://builtin.com/job/senior-user-experience-researcher/12390932",
+      "source": "Builtin",
+      "postedAt": "2026-11-21T00:00:00+00:00"
     },
     {
       "id": "Workable-B333E86164",
@@ -1040,23 +1278,6 @@
       "postedAt": "2026-11-20T03:13:44.740000"
     },
     {
-      "id": "Welcometothejungle-08c44c46-8879-42c5-8514-2ad686188e6a",
-      "title": "Lead UX Researcher",
-      "company": "Condé Nast",
-      "location": "London, United Kingdom",
-      "region": "UK & Ireland",
-      "state": "",
-      "locationType": "remote",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://www.welcometothejungle.com/en/companies/sNlLou/jobs/lead-ux-researcher_london_uz7dywnt",
-      "source": "Welcometothejungle",
-      "postedAt": "2026-11-20T00:08:41+00:00"
-    },
-    {
       "id": "Phenom-R-10401136",
       "title": "Principal User Experience (UX) Researcher",
       "company": "Fiserv",
@@ -1108,11 +1329,45 @@
       "postedAt": "2026-11-20T00:00:00+00:00"
     },
     {
-      "id": "Workday-rabobank.wd3.myworkdayjobs.com/job/Utrecht-Croeselaan-18/User-Experience--UX--Researcher_JR_00147949",
-      "title": "User Experience (UX) Researcher",
-      "company": "Rabobank",
-      "location": "Utrecht Croeselaan 18",
-      "region": "Europe",
+      "id": "Workday-etsy.wd5.myworkdayjobs.com/job/Brooklyn-New-York/UX-Research-IC4_JR5886",
+      "title": "Staff Quantitative UX Researcher",
+      "company": "Etsy",
+      "location": "Brooklyn, New York",
+      "region": "US",
+      "state": "NY",
+      "locationType": "remote",
+      "seniority": "staff",
+      "tags": [
+        "Quantitative"
+      ],
+      "salary": "",
+      "url": "https://etsy.wd5.myworkdayjobs.com/etsy_careers/job/Brooklyn-New-York/UX-Research-IC4_JR5886-1",
+      "source": "Workday",
+      "postedAt": "2026-11-20T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-umd.wd1.myworkdayjobs.com/job/University-of-Maryland-College-Park/Human-Factors-Engineer_JR105484",
+      "title": "Human Factors Engineer",
+      "company": "Umd",
+      "location": "University of Maryland College Park",
+      "region": "US",
+      "state": "MD",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Human-Factors-Engineer_JR105484",
+      "source": "Workday",
+      "postedAt": "2026-11-20T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12363573",
+      "title": "User Experience Research Expert",
+      "company": "Sap",
+      "location": "São Leopoldo, Rio Grande do Sul, BRA",
+      "region": "Rest of World",
       "state": "",
       "locationType": "onsite",
       "seniority": "mid",
@@ -1120,8 +1375,42 @@
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/User-Experience--UX--Researcher_JR_00147949",
-      "source": "Workday",
+      "url": "https://builtin.com/job/user-experience-research-expert/12363573",
+      "source": "Builtin",
+      "postedAt": "2026-11-20T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12377065",
+      "title": "User Experience (UX) Researcher",
+      "company": "Rabobank",
+      "location": "De Laan, Utrechtse Heuvelrug, NLD",
+      "region": "US",
+      "state": "Remote",
+      "locationType": "remote",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/user-experience-ux-researcher/12377065",
+      "source": "Builtin",
+      "postedAt": "2026-11-20T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12358709",
+      "title": "Senior User Researcher",
+      "company": "Fidelity International",
+      "location": "Office, Machaze, Manica, MOZ",
+      "region": "US",
+      "state": "Remote",
+      "locationType": "remote",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/senior-user-researcher/12358709",
+      "source": "Builtin",
       "postedAt": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -1227,6 +1516,23 @@
       "postedAt": "2026-11-19T00:14:55+00:00"
     },
     {
+      "id": "Builtin-12338660",
+      "title": "UX Researcher",
+      "company": "Wargaming",
+      "location": "Austin, TX, USA",
+      "region": "US",
+      "state": "TX",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/ux-researcher/12338660",
+      "source": "Builtin",
+      "postedAt": "2026-11-19T00:00:00+00:00"
+    },
+    {
       "id": "Workday-datev.wd3.myworkdayjobs.com/job/Nuremberg/Specialist-UX-Research--m-w-d---befr-2-Jahre-_ID15678",
       "title": "Erfahrener UX-Researcher (m/w/d) (befr. 2 Jahre)",
       "company": "Datev (datev Careers)",
@@ -1241,6 +1547,57 @@
       "salary": "",
       "url": "https://datev.wd3.myworkdayjobs.com/Datev_Careers/job/Nuremberg/Specialist-UX-Research--m-w-d---befr-2-Jahre-_ID15678-1",
       "source": "Workday",
+      "postedAt": "2026-11-19T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-fil.wd3.myworkdayjobs.com/job/Kingswood-Fields-Office/Senior-User-Researcher_J71251",
+      "title": "Senior User Researcher",
+      "company": "Fil",
+      "location": "Kingswood Fields Office",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://fil.wd3.myworkdayjobs.com/001/job/Kingswood-Fields-Office/Senior-User-Researcher_J71251",
+      "source": "Workday",
+      "postedAt": "2026-11-19T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12337949",
+      "title": "Human Factors Associate",
+      "company": "UL Solutions",
+      "location": "Chicago, IL, USA; Concord, MA, USA",
+      "region": "US",
+      "state": "IL",
+      "locationType": "onsite",
+      "seniority": "junior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "$75k to $95k",
+      "url": "https://builtin.com/job/human-factors-associate/12337949",
+      "source": "Builtin",
+      "postedAt": "2026-11-19T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12338033",
+      "title": "Sr. UX Researcher (UXR-2-112026)",
+      "company": "Koru UX Design",
+      "location": "India",
+      "region": "India",
+      "state": "",
+      "locationType": "remote",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/sr-ux-researcher-uxr-2-112026/12338033",
+      "source": "Builtin",
       "postedAt": "2026-11-19T00:00:00+00:00"
     },
     {
@@ -1414,6 +1771,23 @@
       "postedAt": "2026-11-18T00:00:00+00:00"
     },
     {
+      "id": "Workday-novartis.wd3.myworkdayjobs.com/job/Barcelona-Gran-Va/Senior-User-Researcher_REQ-10090765",
+      "title": "Senior User Researcher",
+      "company": "Novartis",
+      "location": "Barcelona Gran Vía",
+      "region": "Europe",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://novartis.wd3.myworkdayjobs.com/novartis_careers/job/Barcelona-Gran-Va/Senior-User-Researcher_REQ-10090765-1",
+      "source": "Workday",
+      "postedAt": "2026-11-18T00:00:00+00:00"
+    },
+    {
       "id": "Brightermonday-ug-1149266",
       "title": "Senior Design Researcher - User Science",
       "company": "Canonical",
@@ -1550,23 +1924,6 @@
       "postedAt": "2026-11-17T06:10:37+00:00"
     },
     {
-      "id": "Greenhouse-8395199",
-      "title": "UX Researcher",
-      "company": "Wargaming",
-      "location": "Austin",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8395199",
-      "source": "Greenhouse",
-      "postedAt": "2026-11-17T05:46:28-05:00"
-    },
-    {
       "id": "Clearcompany-1bfff6e5-9dde-5f36-d5c5-07d796d11f93",
       "title": "Interaction Designer/User Researcher/Usability Tester",
       "company": "Amatriot Group, Llc",
@@ -1598,6 +1955,40 @@
       "salary": "",
       "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Senior-User-Experience-Researcher_2623331",
       "source": "Workday",
+      "postedAt": "2026-11-17T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-walmart.wd504.myworkdayjobs.com/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior--Design-Researcher_R-2690607",
+      "title": "(USA) Senior, Design Researcher",
+      "company": "Walmart",
+      "location": "(USA) Upstream Building AR Bentonville Home Office",
+      "region": "US",
+      "state": "AR",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior--Design-Researcher_R-2690607-1",
+      "source": "Workday",
+      "postedAt": "2026-11-17T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12296456",
+      "title": "Interaction Designer/User Researcher/Usability Tester",
+      "company": "The Amatriot Group",
+      "location": "United States",
+      "region": "US",
+      "state": "Remote",
+      "locationType": "remote",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "$71k to $86k",
+      "url": "https://builtin.com/job/interaction-designer-user-researcher-usability-tester/12296456",
+      "source": "Builtin",
       "postedAt": "2026-11-17T00:00:00+00:00"
     },
     {
@@ -1667,23 +2058,6 @@
       "url": "https://jobs.ashbyhq.com/finni-health/af74b9b7-e1da-48d6-a026-8ed82c6f344a",
       "source": "Ashby",
       "postedAt": "2026-11-16T23:25:06.299000+00:00"
-    },
-    {
-      "id": "Eures-MTkwNDctazYxNDczLjIxMDgtUyAx",
-      "title": "Human Factors Engineer (m/w/d) bei Airbus in Manching (Ingenieur/in - Maschinenbau)",
-      "company": "Scope Engineering Gmbh",
-      "location": "DE (DE21J)",
-      "region": "Europe",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTkwNDctazYxNDczLjIxMDgtUyAx?lang=en",
-      "source": "Eures",
-      "postedAt": "2026-11-16T23:11:20.799000"
     },
     {
       "id": "Workable-BA86899476",
@@ -1771,6 +2145,23 @@
       "postedAt": "2026-11-16T05:03:41+00:00"
     },
     {
+      "id": "Workday-etsy.wd5.myworkdayjobs.com/job/Brooklyn-New-York/UX-Research-IC3_JR6166",
+      "title": "Senior UX Researcher",
+      "company": "Etsy",
+      "location": "Brooklyn, New York",
+      "region": "US",
+      "state": "NY",
+      "locationType": "remote",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://etsy.wd5.myworkdayjobs.com/etsy_careers/job/Brooklyn-New-York/UX-Research-IC3_JR6166-1",
+      "source": "Workday",
+      "postedAt": "2026-11-16T00:00:00+00:00"
+    },
+    {
       "id": "Mycareersfuture-384875d90f48f77fa0008324f0115111",
       "title": "Research Engineer/Fellow (UX) - JL (861)",
       "company": "Singapore Institute OF Technology",
@@ -1837,6 +2228,57 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQ3NTEtNDE3QTI1NjQxLVMgMQ?lang=en",
       "source": "Eures",
       "postedAt": "2026-11-14T22:40:41.768000"
+    },
+    {
+      "id": "Workday-ag.wd3.myworkdayjobs.com/job/Getafe/XMLNAME--Discover-I-2027-2028--Internship-Cockpit-Design-and-Human-Factors-Engineering_JR10456364",
+      "title": "#Discover I 2027-2028  Internship Cockpit Design and Human Factors Engineering",
+      "company": "AG",
+      "location": "Getafe",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "junior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://ag.wd3.myworkdayjobs.com/airbus/job/Getafe/XMLNAME--Discover-I-2027-2028--Internship-Cockpit-Design-and-Human-Factors-Engineering_JR10456364",
+      "source": "Workday",
+      "postedAt": "2026-11-14T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-nc.wd108.myworkdayjobs.com/job/Wake-County-NC/Training-Lead-for-Change-Management-and-User-Research_JR-128490",
+      "title": "Training Lead for Change Management and User Research",
+      "company": "NC",
+      "location": "Wake County, NC",
+      "region": "US",
+      "state": "NC",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Training-Lead-for-Change-Management-and-User-Research_JR-128490",
+      "source": "Workday",
+      "postedAt": "2026-11-14T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-strayer.wd1.myworkdayjobs.com/job/Remote/Sr-Product-Manager--Product-Design---User-Research--Sophia-Learning_R31355",
+      "title": "Sr. Product Manager, Product Design & User Research, Sophia Learning",
+      "company": "Strayer",
+      "location": "Remote",
+      "region": "US",
+      "state": "Remote",
+      "locationType": "remote",
+      "seniority": "lead",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Sr-Product-Manager--Product-Design---User-Research--Sophia-Learning_R31355-1",
+      "source": "Workday",
+      "postedAt": "2026-11-14T00:00:00+00:00"
     },
     {
       "id": "Wellfound-5067509",
@@ -1921,6 +2363,23 @@
       "salary": "",
       "url": "https://jobs.jobvite.com/kymanox/job/onr6Afwe",
       "source": "Jobvite",
+      "postedAt": "2026-11-13T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-leidos.wd5.myworkdayjobs.com/job/Baltimore-MD/Human-Centered-Design--HCD--Lead--UI-UX-Researcher_R-00193036",
+      "title": "Human-Centered Design (HCD) Lead, UI/UX Researcher",
+      "company": "Leidos",
+      "location": "Baltimore, MD",
+      "region": "US",
+      "state": "MD",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://leidos.wd5.myworkdayjobs.com/external/job/Baltimore-MD/Human-Centered-Design--HCD--Lead--UI-UX-Researcher_R-00193036",
+      "source": "Workday",
       "postedAt": "2026-11-13T00:00:00+00:00"
     },
     {
@@ -2247,6 +2706,57 @@
       "postedAt": "2026-11-12T00:00:00+00:00"
     },
     {
+      "id": "Workday-myhcm.wd3.myworkdayjobs.com/job/Cape-Town/UX-Researcher_JR13813",
+      "title": "UX Researcher",
+      "company": "Betway Group",
+      "location": "2 Locations",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://myhcm.wd3.myworkdayjobs.com/betway/job/Cape-Town/UX-Researcher_JR13813",
+      "source": "Workday",
+      "postedAt": "2026-11-12T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-stryker.wd1.myworkdayjobs.com/job/Fort-Lauderdale-Florida/Human-Factors--Usability-Engineer_R575893",
+      "title": "Staff Human Factors, Usability Engineer",
+      "company": "Stryker",
+      "location": "Fort Lauderdale, Florida",
+      "region": "US",
+      "state": "FL",
+      "locationType": "onsite",
+      "seniority": "staff",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://stryker.wd1.myworkdayjobs.com/strykercareers/job/Fort-Lauderdale-Florida/Human-Factors--Usability-Engineer_R575893",
+      "source": "Workday",
+      "postedAt": "2026-11-12T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12200407",
+      "title": "Junior User Researcher – Experiences",
+      "company": "Fever",
+      "location": "Madrid, Comunidad de Madrid, ESP",
+      "region": "Europe",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "junior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/junior-user-researcher-experiences/12200407",
+      "source": "Builtin",
+      "postedAt": "2026-11-12T00:00:00+00:00"
+    },
+    {
       "id": "Eures-MTI4MTEtMjM3NjI4MC1TIDE",
       "title": "User Experience Designer (m/w/d), Stuttgart (UX-Researcher/in)",
       "company": "Thieme Group / Georg Thieme Verlag KG",
@@ -2298,6 +2808,40 @@
       "postedAt": "2026-11-11T13:35:07.949000+00:00"
     },
     {
+      "id": "Workday-boeing.wd1.myworkdayjobs.com/job/BRA---Sao-Jose-dos-Campos-Brazil/Mid-Level-Human-Factors-Engineer_JR2026528942",
+      "title": "Mid-Level Human Factors Engineer",
+      "company": "Boeing",
+      "location": "BRA - Sao Jose dos Campos, Brazil",
+      "region": "Rest of World",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/BRA---Sao-Jose-dos-Campos-Brazil/Mid-Level-Human-Factors-Engineer_JR2026528942",
+      "source": "Workday",
+      "postedAt": "2026-11-11T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-gevernova.wd5.myworkdayjobs.com/job/Wilmington-NC-USA/Lead-Human-Factors-Engineer_R5057132",
+      "title": "Lead Human Factors Engineer",
+      "company": "Gevernova (only Confidential Executive Recruiting)",
+      "location": "2 Locations",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Wilmington-NC-USA/Lead-Human-Factors-Engineer_R5057132-1",
+      "source": "Workday",
+      "postedAt": "2026-11-11T00:00:00+00:00"
+    },
+    {
       "id": "Zoho Recruit-657802000005347190",
       "title": "Design Researcher / Psycho-Aesthetics® Specialist",
       "company": "Rksdesign",
@@ -2329,6 +2873,40 @@
       "salary": "",
       "url": "https://scrumconnect.zohorecruit.eu/jobs/Careers/52781000021667238",
       "source": "Zoho Recruit",
+      "postedAt": "2026-11-11T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-11154607",
+      "title": "Sr Lead UX Researcher",
+      "company": "Cox Enterprises",
+      "location": "Atlanta, GA, USA",
+      "region": "US",
+      "state": "GA",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "$148k to $248k",
+      "url": "https://builtin.com/job/sr-lead-ux-researcher/11154607",
+      "source": "Builtin",
+      "postedAt": "2026-11-11T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-11241326",
+      "title": "Senior User Experience (UX) Researcher",
+      "company": "Smith Micro Software",
+      "location": "Pittsburgh, PA, USA",
+      "region": "US",
+      "state": "PA",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/senior-user-experience-ux-researcher/11241326",
+      "source": "Builtin",
       "postedAt": "2026-11-11T00:00:00+00:00"
     },
     {
@@ -2638,6 +3216,40 @@
       "postedAt": "2026-11-09T00:00:00+00:00"
     },
     {
+      "id": "Workday-cox.wd1.myworkdayjobs.com/job/Atlanta-GA/Sr-Lead-UX-Researcher_R202682396",
+      "title": "Sr Lead UX Researcher",
+      "company": "Cox",
+      "location": "Atlanta GA",
+      "region": "US",
+      "state": "GA",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://cox.wd1.myworkdayjobs.com/cox_external_career_site_1/job/Atlanta-GA/Sr-Lead-UX-Researcher_R202682396-1",
+      "source": "Workday",
+      "postedAt": "2026-11-09T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12145261",
+      "title": "Senior User Research Analyst",
+      "company": "Vantor",
+      "location": "McLean, VA, USA",
+      "region": "US",
+      "state": "VA",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "$120k to $176k",
+      "url": "https://builtin.com/job/senior-user-research-analyst/12145261",
+      "source": "Builtin",
+      "postedAt": "2026-11-09T00:00:00+00:00"
+    },
+    {
       "id": "Oracle-ecqf.fa.em2.oraclecloud.com:9971",
       "title": "Sr. Research, User Experience & Human Factors",
       "company": "Ipsos",
@@ -2721,6 +3333,23 @@
       "url": "https://jobs.ashbyhq.com/phantom/0c422449-5b05-41ee-a000-0d5c04f78bea",
       "source": "Ashby",
       "postedAt": "2026-11-07T01:10:48.668000+00:00"
+    },
+    {
+      "id": "Workday-kainos.wd3.myworkdayjobs.com/job/Birmingham/User-Researcher--Public-_JR_18155",
+      "title": "User Researcher",
+      "company": "Kainos",
+      "location": "3 Locations",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://kainos.wd3.myworkdayjobs.com/kainos/job/Birmingham/User-Researcher--Public-_JR_18155",
+      "source": "Workday",
+      "postedAt": "2026-11-07T00:00:00+00:00"
     },
     {
       "id": "Eightfold-200064919",
@@ -2859,6 +3488,23 @@
       "postedAt": "2026-11-06T00:00:00+00:00"
     },
     {
+      "id": "Workday-condenast.wd115.myworkdayjobs.com/job/The-Adelphi-London-GB/Lead-UX-Designer_R-25306",
+      "title": "Lead UX Researcher",
+      "company": "Condé Nast",
+      "location": "The Adelphi, London, GB",
+      "region": "UK & Ireland",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://condenast.wd115.myworkdayjobs.com/condecareers/job/The-Adelphi-London-GB/Lead-UX-Designer_R-25306",
+      "source": "Workday",
+      "postedAt": "2026-11-06T00:00:00+00:00"
+    },
+    {
       "id": "Zoho Recruit-52781000021578565",
       "title": "Senior User Researcher (SC Eligible/ SC Cleared)",
       "company": "Scrumconnect Limited",
@@ -2940,6 +3586,57 @@
       ],
       "salary": "",
       "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/US---California---Thousand-Oaks/Senior-Human-Factors-Engineer_R-260580",
+      "source": "Workday",
+      "postedAt": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-michelinhr.wd3.myworkdayjobs.com/job/Pune/AI-UX-UI-Designer-Researcher_R-2026034120",
+      "title": "UX/UI Designer/Researcher",
+      "company": "Michelin",
+      "location": "Pune",
+      "region": "India",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://michelinhr.wd3.myworkdayjobs.com/michelin/job/Pune/AI-UX-UI-Designer-Researcher_R-2026034120",
+      "source": "Workday",
+      "postedAt": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-wk.wd3.myworkdayjobs.com/job/NLD---Hoevelaken/Senior-User-Researcher-with-Dutch_R0059257",
+      "title": "Senior User Researcher with Dutch",
+      "company": "WK",
+      "location": "NLD - Hoevelaken",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://wk.wd3.myworkdayjobs.com/external/job/NLD---Hoevelaken/Senior-User-Researcher-with-Dutch_R0059257",
+      "source": "Workday",
+      "postedAt": "2026-11-05T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-darktrace.wd3.myworkdayjobs.com/job/Cambridge-Office-United-Kingdom/Senior-UX-Researcher_JR102526",
+      "title": "Senior UX Researcher",
+      "company": "Darktrace",
+      "location": "Cambridge Office, United Kingdom",
+      "region": "UK & Ireland",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://darktrace.wd3.myworkdayjobs.com/DarktaceExternal/job/Cambridge-Office-United-Kingdom/Senior-UX-Researcher_JR102526-1",
       "source": "Workday",
       "postedAt": "2026-11-05T00:00:00+00:00"
     },
@@ -3078,6 +3775,40 @@
       "url": "https://toss.im/career/job-detail?gh_jid=8188232003",
       "source": "Greenhouse",
       "postedAt": "2026-11-04T01:24:06-05:00"
+    },
+    {
+      "id": "Workday-wk.wd3.myworkdayjobs.com/job/NLD---Alphen-Aan-Den-Rijn/Senior-CX-UX-Researcher_R0060623",
+      "title": "Senior CX/UX Researcher",
+      "company": "WK",
+      "location": "NLD - Alphen Aan Den Rijn",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://wk.wd3.myworkdayjobs.com/external/job/NLD---Alphen-Aan-Den-Rijn/Senior-CX-UX-Researcher_R0060623",
+      "source": "Workday",
+      "postedAt": "2026-11-04T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-12077556",
+      "title": "UI/UX Researcher",
+      "company": "Intelerad Medical Systems",
+      "location": "Canada",
+      "region": "Canada",
+      "state": "",
+      "locationType": "remote",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/ui-ux-researcher/12077556",
+      "source": "Builtin",
+      "postedAt": "2026-11-04T00:00:00+00:00"
     },
     {
       "id": "Oracle-elhe.fa.us8.oraclecloud.com:2284",
@@ -3539,23 +4270,6 @@
       "postedAt": "2026-10-29T00:00:00"
     },
     {
-      "id": "Amazon-10587475",
-      "title": "Sr. UX Product Researcher, AWS Region Services",
-      "company": "Amazon",
-      "location": "New York, New York, USA",
-      "region": "US",
-      "state": "NY",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://www.amazon.jobs/en/jobs/10587475/sr-ux-product-researcher-aws-region-services",
-      "source": "Amazon",
-      "postedAt": "2026-10-29T00:00:00"
-    },
-    {
       "id": "Amazon-10592726",
       "title": "UX Researcher II - AMZ27151.2",
       "company": "Amazon",
@@ -3569,6 +4283,23 @@
       ],
       "salary": "",
       "url": "https://www.amazon.jobs/en/jobs/10592726/ux-researcher-ii-amz27151-2",
+      "source": "Amazon",
+      "postedAt": "2026-10-29T00:00:00"
+    },
+    {
+      "id": "Amazon-10587475",
+      "title": "Sr. UX Product Researcher, AWS Region Services",
+      "company": "Amazon",
+      "location": "New York, New York, USA",
+      "region": "US",
+      "state": "NY",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://www.amazon.jobs/en/jobs/10587475/sr-ux-product-researcher-aws-region-services",
       "source": "Amazon",
       "postedAt": "2026-10-29T00:00:00"
     },
@@ -3726,6 +4457,40 @@
       "postedAt": "2026-10-27T05:42:03.132000+00:00"
     },
     {
+      "id": "Builtin-11900886",
+      "title": "UX/UI Researcher",
+      "company": "Yaqeen Institute For Islamic Research",
+      "location": "Canada",
+      "region": "Canada",
+      "state": "",
+      "locationType": "remote",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/ux-ui-researcher/11900886",
+      "source": "Builtin",
+      "postedAt": "2026-10-27T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-11903862",
+      "title": "Lead Researcher - Mixed Method",
+      "company": "Dentsu",
+      "location": "Bengaluru, Bengaluru Urban, Karnataka, IND",
+      "region": "India",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Mixed Methods"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/lead-researcher-mixed-method/11903862",
+      "source": "Builtin",
+      "postedAt": "2026-10-27T00:00:00+00:00"
+    },
+    {
       "id": "Smartrecruiters-744000157919529",
       "title": "Experience Team – UX Research Internships – Summer 2027",
       "company": "Servicenow",
@@ -3792,6 +4557,23 @@
       "url": "https://winid.teamtailor.com/jobs/8614463-manager-in-ergonomics-human-factors-germany",
       "source": "Teamtailor",
       "postedAt": "2026-10-26T11:38:34+01:00"
+    },
+    {
+      "id": "Builtin-11869765",
+      "title": "Sr. UX Researcher",
+      "company": "Kfc",
+      "location": "United States; Plano, TX, USA",
+      "region": "US",
+      "state": "TX",
+      "locationType": "remote",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "$122k to $143k",
+      "url": "https://builtin.com/job/sr-ux-researcher/11869765",
+      "source": "Builtin",
+      "postedAt": "2026-10-26T00:00:00+00:00"
     },
     {
       "id": "Jibe-spa.jibeapply.com:23764",
@@ -3877,23 +4659,6 @@
       "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98191",
       "source": "Oracle",
       "postedAt": "2026-10-23T00:00:00"
-    },
-    {
-      "id": "Eightfold-LEADU020504",
-      "title": "Quantitative User Researcher & Behavioral Insights Lead",
-      "company": "Ukg",
-      "location": "Lowell, MA, US; Atlanta, GA, US; Sunrise, FL, US",
-      "region": "US",
-      "state": "MA",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Quantitative"
-      ],
-      "salary": "",
-      "url": "https://ukg.eightfold.ai/careers/job/893397956169",
-      "source": "Eightfold",
-      "postedAt": "2026-10-22T16:20:03+00:00"
     },
     {
       "id": "Workday-elekta.wd3.myworkdayjobs.com/job/Stockholm/Master-Thesis-Usability-Evaluation-and-Modernization-Strategy-for-a-Safety-Critical-Medical-Device-User-Interface_R2026-1485",
@@ -4659,6 +5424,23 @@
       "url": "https://jobs.smartrecruiters.com/carousellgroup/744000153964329",
       "source": "Smartrecruiters",
       "postedAt": "2026-10-07T02:57:58.872000+00:00"
+    },
+    {
+      "id": "Builtin-11561592",
+      "title": "UX Designer / UX Researcher",
+      "company": "Mthree",
+      "location": "United States",
+      "region": "US",
+      "state": "Remote",
+      "locationType": "remote",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "$70k to $75k",
+      "url": "https://builtin.com/job/ux-designer-ux-researcher/11561592",
+      "source": "Builtin",
+      "postedAt": "2026-10-07T00:00:00+00:00"
     },
     {
       "id": "Smartrecruiters-744000153771119",
@@ -6157,23 +6939,6 @@
       "postedAt": ""
     },
     {
-      "id": "Workday-ag.wd3.myworkdayjobs.com/job/Getafe/XMLNAME--Discover-I-2027-2028--Internship-Cockpit-Design-and-Human-Factors-Engineering_JR10456364",
-      "title": "#Discover I 2027-2028  Internship Cockpit Design and Human Factors Engineering",
-      "company": "AG",
-      "location": "Getafe",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "junior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://ag.wd3.myworkdayjobs.com/airbus/job/Getafe/XMLNAME--Discover-I-2027-2028--Internship-Cockpit-Design-and-Human-Factors-Engineering_JR10456364",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
       "id": "Workday-ag.wd3.myworkdayjobs.com/job/Toulouse-Area/ATR---Human-Factors-Specialist--M-F-_JR10434714",
       "title": "ATR - Human Factors Specialist (M/F)",
       "company": "AG",
@@ -6208,57 +6973,6 @@
       "postedAt": ""
     },
     {
-      "id": "Workday-boeing.wd1.myworkdayjobs.com/job/BRA---Sao-Jose-dos-Campos-Brazil/Mid-Level-Human-Factors-Engineer_JR2026528942",
-      "title": "Mid-Level Human Factors Engineer",
-      "company": "Boeing",
-      "location": "BRA - Sao Jose dos Campos, Brazil",
-      "region": "Rest of World",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/BRA---Sao-Jose-dos-Campos-Brazil/Mid-Level-Human-Factors-Engineer_JR2026528942-1",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-gevernova.wd5.myworkdayjobs.com/job/Wilmington-NC-USA/Lead-Human-Factors-Engineer_R5057132",
-      "title": "Lead Human Factors Engineer",
-      "company": "Gevernova (only Confidential Executive Recruiting)",
-      "location": "2 Locations",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Wilmington-NC-USA/Lead-Human-Factors-Engineer_R5057132-1",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-cox.wd1.myworkdayjobs.com/job/Atlanta-GA/Sr-Lead-UX-Researcher_R202682396",
-      "title": "Sr Lead UX Researcher",
-      "company": "Cox",
-      "location": "Atlanta GA",
-      "region": "US",
-      "state": "GA",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://cox.wd1.myworkdayjobs.com/cox_external_career_site_1/job/Atlanta-GA/Sr-Lead-UX-Researcher_R202682396-1",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
       "id": "Workday-dentsuaegis.wd3.myworkdayjobs.com/job/IND-DGS-Office-Bengaluru-Manyata-Embassy-Business-Park/Lead-Researcher---Mixed-Method_R1121673",
       "title": "Lead Researcher - Mixed Method",
       "company": "Dentsuaegis",
@@ -6272,74 +6986,6 @@
       ],
       "salary": "",
       "url": "https://dentsuaegis.wd3.myworkdayjobs.com/dan_global/job/IND-DGS-Office-Bengaluru-Manyata-Embassy-Business-Park/Lead-Researcher---Mixed-Method_R1121673",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-etsy.wd5.myworkdayjobs.com/job/Brooklyn-New-York/UX-Research-IC4_JR5886",
-      "title": "Staff Quantitative UX Researcher",
-      "company": "Etsy",
-      "location": "Brooklyn, New York",
-      "region": "US",
-      "state": "NY",
-      "locationType": "remote",
-      "seniority": "staff",
-      "tags": [
-        "Quantitative"
-      ],
-      "salary": "",
-      "url": "https://etsy.wd5.myworkdayjobs.com/etsy_careers/job/Brooklyn-New-York/UX-Research-IC4_JR5886-1",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-etsy.wd5.myworkdayjobs.com/job/Brooklyn-New-York/UX-Research-IC3_JR6166",
-      "title": "Senior UX Researcher",
-      "company": "Etsy",
-      "location": "Brooklyn, New York",
-      "region": "US",
-      "state": "NY",
-      "locationType": "remote",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://etsy.wd5.myworkdayjobs.com/etsy_careers/job/Brooklyn-New-York/UX-Research-IC3_JR6166-1",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-fil.wd3.myworkdayjobs.com/job/Kingswood-Fields-Office/Senior-User-Researcher_J71251",
-      "title": "Senior User Researcher",
-      "company": "Fil",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://fil.wd3.myworkdayjobs.com/001/job/Kingswood-Fields-Office/Senior-User-Researcher_J71251",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-tti.wd1.myworkdayjobs.com/job/Anderson-SC/Design-Researcher-2_R79681",
-      "title": "Design Researcher 2",
-      "company": "Tti (tti Pe)",
-      "location": "Anderson, SC",
-      "region": "US",
-      "state": "SC",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Design-Researcher-2_R79681",
       "source": "Workday",
       "postedAt": ""
     },
@@ -6361,19 +7007,19 @@
       "postedAt": ""
     },
     {
-      "id": "Workday-fiserv.wd5.myworkdayjobs.com/job/New-York-New-York/Senior-UX-Researcher_R-10401136",
-      "title": "Principal User Experience (UX) Researcher",
-      "company": "There's A Reason Why Fiserv",
-      "location": "New York, New York",
+      "id": "Workday-tti.wd1.myworkdayjobs.com/job/Anderson-SC/Design-Researcher-2_R79681",
+      "title": "Design Researcher 2",
+      "company": "Tti (tti Pe)",
+      "location": "Anderson, SC",
       "region": "US",
-      "state": "NY",
+      "state": "SC",
       "locationType": "onsite",
-      "seniority": "staff",
+      "seniority": "mid",
       "tags": [
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://fiserv.wd5.myworkdayjobs.com/ext/job/New-York-New-York/Senior-UX-Researcher_R-10401136",
+      "url": "https://tti.wd1.myworkdayjobs.com/TTI_PE/job/Anderson-SC/Design-Researcher-2_R79681",
       "source": "Workday",
       "postedAt": ""
     },
@@ -6429,6 +7075,23 @@
       "postedAt": ""
     },
     {
+      "id": "Workday-gehc.wd5.myworkdayjobs.com/job/Waukesha/MR-Lead-Systems-Engineer--Usability_R4044941",
+      "title": "MR Lead Systems Engineer, Usability",
+      "company": "Gehc",
+      "location": "Waukesha",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/Waukesha/MR-Lead-Systems-Engineer--Usability_R4044941",
+      "source": "Workday",
+      "postedAt": ""
+    },
+    {
       "id": "Workday-insulet.wd5.myworkdayjobs.com/job/Acton-Massachusetts/Principal-User-Experience-Researcher_REQ-2026-18937",
       "title": "Principal User Experience Researcher -Acton, MA or San Diego, CA (Hybrid)",
       "company": "Insulet Corporation",
@@ -6446,23 +7109,6 @@
       "postedAt": ""
     },
     {
-      "id": "Workday-kainos.wd3.myworkdayjobs.com/job/Birmingham/User-Researcher--Public-_JR_18155",
-      "title": "User Researcher",
-      "company": "Kainos",
-      "location": "3 Locations",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://kainos.wd3.myworkdayjobs.com/kainos/job/Birmingham/User-Researcher--Public-_JR_18155",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
       "id": "Workday-kainos.wd3.myworkdayjobs.com/job/Birmingham/User-Researcher--Defence-_JR_18226",
       "title": "User Researcher (Defence)",
       "company": "Kainos",
@@ -6476,23 +7122,6 @@
       ],
       "salary": "",
       "url": "https://kainos.wd3.myworkdayjobs.com/kainos/job/Birmingham/User-Researcher--Defence-_JR_18226",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-gehc.wd5.myworkdayjobs.com/job/Waukesha/MR-Lead-Systems-Engineer--Usability_R4044941",
-      "title": "MR Lead Systems Engineer, Usability",
-      "company": "Gehc",
-      "location": "Waukesha",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/Waukesha/MR-Lead-Systems-Engineer--Usability_R4044941",
       "source": "Workday",
       "postedAt": ""
     },
@@ -6531,57 +7160,6 @@
       "postedAt": ""
     },
     {
-      "id": "Workday-freseniusmedicalcare.wd3.myworkdayjobs.com/job/Suzhou-Jiangsu-China/Expert-Global-Human-Factors-Engineering_R0259397",
-      "title": "Expert Global Human Factors Engineering",
-      "company": "Freseniusmedicalcare",
-      "location": "Suzhou, Jiangsu, China",
-      "region": "APAC",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Suzhou-Jiangsu-China/Expert-Global-Human-Factors-Engineering_R0259397-1",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-freseniusmedicalcare.wd3.myworkdayjobs.com/job/Suzhou-Jiangsu-China/Engineer--Program-Application-Management---Human-Factors-Engineering_R0259360",
-      "title": "Engineer, Program Application Management / Human Factors Engineering",
-      "company": "Freseniusmedicalcare",
-      "location": "Suzhou, Jiangsu, China",
-      "region": "APAC",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Suzhou-Jiangsu-China/Engineer--Program-Application-Management---Human-Factors-Engineering_R0259360-2",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-myhcm.wd3.myworkdayjobs.com/job/Cape-Town/UX-Researcher_JR13813",
-      "title": "UX Researcher",
-      "company": "Betway Group",
-      "location": "2 Locations",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://myhcm.wd3.myworkdayjobs.com/betway/job/Cape-Town/UX-Researcher_JR13813",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
       "id": "Workday-medline.wd5.myworkdayjobs.com/job/Northfield-Illinois/Senior-Human-Factors-Engineer_R2616001",
       "title": "Senior Human Factors Engineer",
       "company": "Medline",
@@ -6599,57 +7177,6 @@
       "postedAt": ""
     },
     {
-      "id": "Workday-michelinhr.wd3.myworkdayjobs.com/job/Pune/AI-UX-UI-Designer-Researcher_R-2026034120",
-      "title": "UX/UI Designer/Researcher",
-      "company": "Michelin",
-      "location": "Pune",
-      "region": "India",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://michelinhr.wd3.myworkdayjobs.com/michelin/job/Pune/AI-UX-UI-Designer-Researcher_R-2026034120",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-nc.wd108.myworkdayjobs.com/job/Wake-County-NC/Training-Lead-for-Change-Management-and-User-Research_JR-128490",
-      "title": "Training Lead for Change Management and User Research",
-      "company": "NC",
-      "location": "Wake County, NC",
-      "region": "US",
-      "state": "NC",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Training-Lead-for-Change-Management-and-User-Research_JR-128490",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-leidos.wd5.myworkdayjobs.com/job/Baltimore-MD/Human-Centered-Design--HCD--Lead--UI-UX-Researcher_R-00193036",
-      "title": "Human-Centered Design (HCD) Lead, UI/UX Researcher",
-      "company": "Leidos",
-      "location": "Baltimore, MD",
-      "region": "US",
-      "state": "MD",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://leidos.wd5.myworkdayjobs.com/external/job/Baltimore-MD/Human-Centered-Design--HCD--Lead--UI-UX-Researcher_R-00193036",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
       "id": "Workday-motorolasolutions.wd5.myworkdayjobs.com/job/United-Kingdom-Offsite-ZUK99/UX-Researcher_R68323",
       "title": "UX Researcher",
       "company": "Motorolasolutions",
@@ -6663,57 +7190,6 @@
       ],
       "salary": "",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/United-Kingdom-Offsite-ZUK99/UX-Researcher_R68323",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-novartis.wd3.myworkdayjobs.com/job/Barcelona-Gran-Va/Senior-User-Researcher_REQ-10090765",
-      "title": "Senior User Researcher",
-      "company": "Novartis",
-      "location": "Barcelona Gran Vía",
-      "region": "Europe",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://novartis.wd3.myworkdayjobs.com/novartis_careers/job/Barcelona-Gran-Va/Senior-User-Researcher_REQ-10090765-1",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-onehealthineers.wd3.myworkdayjobs.com/job/SRV-LE/Usability-Engineer--On-site-_R-31561",
-      "title": "Usability Engineer (On-site)",
-      "company": "Onehealthineers",
-      "location": "SRV LE",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://onehealthineers.wd3.myworkdayjobs.com/shsjb/job/SRV-LE/Usability-Engineer--On-site-_R-31561-1",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-regeneron.wd1.myworkdayjobs.com/job/RENSS---TECH-VALLEY/Director-Human-Factors---Sustaining-Engineering_R49091",
-      "title": "Director Human Factors & Sustaining Engineering",
-      "company": "Regeneron",
-      "location": "2 Locations",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://regeneron.wd1.myworkdayjobs.com/careers/job/RENSS---TECH-VALLEY/Director-Human-Factors---Sustaining-Engineering_R49091",
       "source": "Workday",
       "postedAt": ""
     },
@@ -6752,6 +7228,23 @@
       "postedAt": ""
     },
     {
+      "id": "Workday-starfish.wd501.myworkdayjobs.com/job/Huntsville-AL/Human-Factors-Usability-Researcher---Evaluator_R2128",
+      "title": "Human Factors Usability Researcher & Evaluator",
+      "company": "Starfish",
+      "location": "Huntsville, AL",
+      "region": "US",
+      "state": "AL",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Human-Factors-Usability-Researcher---Evaluator_R2128",
+      "source": "Workday",
+      "postedAt": ""
+    },
+    {
       "id": "Workday-ngc.wd1.myworkdayjobs.com/job/United-States-Utah-Roy/Sentinel---Human-Factors-Engineer---User-Experience--UX----19782_R10248684",
       "title": "Sentinel - Human Factors Engineer - User Experience (UX) - 19782",
       "company": "Ngc",
@@ -6786,57 +7279,6 @@
       "postedAt": ""
     },
     {
-      "id": "Workday-iqvia.wd1.myworkdayjobs.com/job/Wayne-PA-United-States-of-America/Senior-UX-Researcher---Design--Remote-_R1572749",
-      "title": "Senior UX Researcher & Design (Remote)",
-      "company": "Iqvia",
-      "location": "Wayne, PA, United States of America",
-      "region": "US",
-      "state": "PA",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Wayne-PA-United-States-of-America/Senior-UX-Researcher---Design--Remote-_R1572749",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-starfish.wd501.myworkdayjobs.com/job/Huntsville-AL/Human-Factors-Usability-Researcher---Evaluator_R2128",
-      "title": "Human Factors Usability Researcher & Evaluator",
-      "company": "Starfish",
-      "location": "Huntsville, AL",
-      "region": "US",
-      "state": "AL",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Human-Factors-Usability-Researcher---Evaluator_R2128",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-umd.wd1.myworkdayjobs.com/job/University-of-Maryland-College-Park/Human-Factors-Engineer_JR105484",
-      "title": "Human Factors Engineer",
-      "company": "Umd",
-      "location": "University of Maryland College Park",
-      "region": "US",
-      "state": "MD",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Human-Factors-Engineer_JR105484",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
       "id": "Workday-umd.wd1.myworkdayjobs.com/job/Experimental-Psychologist---Human-Factors-Researcher_JR105014",
       "title": "Experimental Psychologist / Human Factors Researcher",
       "company": "Umd",
@@ -6850,125 +7292,6 @@
       ],
       "salary": "",
       "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/Experimental-Psychologist---Human-Factors-Researcher_JR105014",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-thomsonreuters.wd5.myworkdayjobs.com/job/United-States-of-America-Eagan-Minnesota/Senior-UX-Researcher_JREQ204349",
-      "title": "Senior UX Researcher",
-      "company": "Thomson Reuters",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Senior-UX-Researcher_JREQ204349-1",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-stryker.wd1.myworkdayjobs.com/job/Fort-Lauderdale-Florida/Human-Factors--Usability-Engineer_R575893",
-      "title": "Staff Human Factors, Usability Engineer",
-      "company": "Stryker",
-      "location": "Fort Lauderdale, Florida",
-      "region": "US",
-      "state": "FL",
-      "locationType": "onsite",
-      "seniority": "staff",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://stryker.wd1.myworkdayjobs.com/strykercareers/job/Fort-Lauderdale-Florida/Human-Factors--Usability-Engineer_R575893",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-viatris.wd5.myworkdayjobs.com/job/Northern-Cross-Dublin-Ireland/Principal-Human-Factors-Engineer--Device-User-Interface_R5674673",
-      "title": "Principal Human Factors Engineer, Device User Interface",
-      "company": "Viatris",
-      "location": "Kent-R&D; Little Chesterford-R&D; Northern Cross, Dublin, Ireland",
-      "region": "UK & Ireland",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "staff",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://viatris.wd5.myworkdayjobs.com/external/job/Northern-Cross-Dublin-Ireland/Principal-Human-Factors-Engineer--Device-User-Interface_R5674673",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-xenergy.wd5.myworkdayjobs.com/job/Frederick---Spectrum-Dr-MD/Manager--Human-Factors-Engineering_R101372",
-      "title": "Manager, Human Factors Engineering",
-      "company": "X Energy",
-      "location": "Frederick - Spectrum Dr., MD",
-      "region": "US",
-      "state": "MD",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://xenergy.wd5.myworkdayjobs.com/x-energyus/job/Frederick---Spectrum-Dr-MD/Manager--Human-Factors-Engineering_R101372-1",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-arlo.wd12.myworkdayjobs.com/job/Milpitas-CA/User-Experience-Researcher_JR100408",
-      "title": "User Experience Researcher",
-      "company": "Arlo",
-      "location": "3 Locations",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://arlo.wd12.myworkdayjobs.com/external_careers/job/Milpitas-CA/User-Experience-Researcher_JR100408",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-wk.wd3.myworkdayjobs.com/job/NLD---Hoevelaken/Senior-User-Researcher-with-Dutch_R0059257",
-      "title": "Senior User Researcher with Dutch",
-      "company": "WK",
-      "location": "NLD - Hoevelaken",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://wk.wd3.myworkdayjobs.com/external/job/NLD---Hoevelaken/Senior-User-Researcher-with-Dutch_R0059257",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-wk.wd3.myworkdayjobs.com/job/NLD---Alphen-Aan-Den-Rijn/Senior-CX-UX-Researcher_R0060623",
-      "title": "Senior CX/UX Researcher",
-      "company": "WK",
-      "location": "NLD - Alphen Aan Den Rijn",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://wk.wd3.myworkdayjobs.com/external/job/NLD---Alphen-Aan-Den-Rijn/Senior-CX-UX-Researcher_R0060623",
       "source": "Workday",
       "postedAt": ""
     },
@@ -7058,6 +7381,91 @@
       "postedAt": ""
     },
     {
+      "id": "Workday-freseniusmedicalcare.wd3.myworkdayjobs.com/job/Suzhou-Jiangsu-China/Expert-Global-Human-Factors-Engineering_R0259397",
+      "title": "Expert Global Human Factors Engineering",
+      "company": "Freseniusmedicalcare",
+      "location": "Suzhou, Jiangsu, China",
+      "region": "APAC",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Suzhou-Jiangsu-China/Expert-Global-Human-Factors-Engineering_R0259397-1",
+      "source": "Workday",
+      "postedAt": ""
+    },
+    {
+      "id": "Workday-freseniusmedicalcare.wd3.myworkdayjobs.com/job/Suzhou-Jiangsu-China/Engineer--Program-Application-Management---Human-Factors-Engineering_R0259360",
+      "title": "Engineer, Program Application Management / Human Factors Engineering",
+      "company": "Freseniusmedicalcare",
+      "location": "Suzhou, Jiangsu, China",
+      "region": "APAC",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Suzhou-Jiangsu-China/Engineer--Program-Application-Management---Human-Factors-Engineering_R0259360-2",
+      "source": "Workday",
+      "postedAt": ""
+    },
+    {
+      "id": "Workday-viatris.wd5.myworkdayjobs.com/job/Northern-Cross-Dublin-Ireland/Principal-Human-Factors-Engineer--Device-User-Interface_R5674673",
+      "title": "Principal Human Factors Engineer, Device User Interface",
+      "company": "Viatris",
+      "location": "Kent-R&D; Little Chesterford-R&D; Northern Cross, Dublin, Ireland",
+      "region": "UK & Ireland",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "staff",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://viatris.wd5.myworkdayjobs.com/external/job/Northern-Cross-Dublin-Ireland/Principal-Human-Factors-Engineer--Device-User-Interface_R5674673",
+      "source": "Workday",
+      "postedAt": ""
+    },
+    {
+      "id": "Workday-xenergy.wd5.myworkdayjobs.com/job/Frederick---Spectrum-Dr-MD/Manager--Human-Factors-Engineering_R101372",
+      "title": "Manager, Human Factors Engineering",
+      "company": "X Energy",
+      "location": "Frederick - Spectrum Dr., MD",
+      "region": "US",
+      "state": "MD",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://xenergy.wd5.myworkdayjobs.com/x-energyus/job/Frederick---Spectrum-Dr-MD/Manager--Human-Factors-Engineering_R101372-1",
+      "source": "Workday",
+      "postedAt": ""
+    },
+    {
+      "id": "Workday-arlo.wd12.myworkdayjobs.com/job/Milpitas-CA/User-Experience-Researcher_JR100408",
+      "title": "User Experience Researcher",
+      "company": "Arlo",
+      "location": "3 Locations",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://arlo.wd12.myworkdayjobs.com/external_careers/job/Milpitas-CA/User-Experience-Researcher_JR100408",
+      "source": "Workday",
+      "postedAt": ""
+    },
+    {
       "id": "Workday-tti.wd1.myworkdayjobs.com/job/Brookfield-WI/Design-Researcher_R79369",
       "title": "Design Researcher",
       "company": "Milwaukee",
@@ -7092,23 +7500,6 @@
       "postedAt": ""
     },
     {
-      "id": "Workday-darktrace.wd3.myworkdayjobs.com/job/Cambridge-Office-United-Kingdom/Senior-UX-Researcher_JR102526",
-      "title": "Senior UX Researcher",
-      "company": "Darktrace",
-      "location": "Cambridge Office, United Kingdom",
-      "region": "UK & Ireland",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://darktrace.wd3.myworkdayjobs.com/DarktaceExternal/job/Cambridge-Office-United-Kingdom/Senior-UX-Researcher_JR102526-1",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
       "id": "Workday-fmr.wd1.myworkdayjobs.com/job/Boston-MA/Co-op--Design-Researcher_2127393",
       "title": "Co-op, Design Researcher",
       "company": "Fidelity",
@@ -7122,23 +7513,6 @@
       ],
       "salary": "",
       "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Boston-MA/Co-op--Design-Researcher_2127393",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-strayer.wd1.myworkdayjobs.com/job/Remote/Sr-Product-Manager--Product-Design---User-Research--Sophia-Learning_R31355",
-      "title": "Sr. Product Manager, Product Design & User Research, Sophia Learning",
-      "company": "Strayer",
-      "location": "Remote",
-      "region": "US",
-      "state": "Remote",
-      "locationType": "remote",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://strayer.wd1.myworkdayjobs.com/SEI/job/Remote/Sr-Product-Manager--Product-Design---User-Research--Sophia-Learning_R31355-1",
       "source": "Workday",
       "postedAt": ""
     },
@@ -7190,23 +7564,6 @@
       ],
       "salary": "",
       "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/Human-Factors-Engineer-Senior_JR103000",
-      "source": "Workday",
-      "postedAt": ""
-    },
-    {
-      "id": "Workday-walmart.wd504.myworkdayjobs.com/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior--Design-Researcher_R-2690607",
-      "title": "(USA) Senior, Design Researcher",
-      "company": "Walmart",
-      "location": "(USA) Upstream Building AR Bentonville Home Office",
-      "region": "US",
-      "state": "AR",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior--Design-Researcher_R-2690607-1",
       "source": "Workday",
       "postedAt": ""
     },
@@ -7638,658 +7995,63 @@
       "postedAt": ""
     },
     {
-      "id": "Builtin-12337949",
-      "title": "Human Factors Associate",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "junior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/human-factors-associate/12337949",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-10925531",
-      "title": "Principal UX Researcher, AI & Developer Platforms",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "staff",
-      "tags": [
-        "AI"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/principal-ux-researcher-ai-developer-platforms/10925531",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12340280",
-      "title": "User Experience Research Intern",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "junior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/user-experience-research-intern/12340280",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-11577486",
+      "id": "Builtin-12415045",
       "title": "UX Researcher",
-      "company": "Unknown",
-      "location": "",
+      "company": "Motorola Solutions, Inc.",
+      "location": "Chicago, IL, USA",
       "region": "US",
-      "state": "US",
-      "locationType": "onsite",
+      "state": "IL",
+      "locationType": "remote",
       "seniority": "mid",
       "tags": [
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://builtin.com/job/ux-researcher/11577486",
+      "url": "https://builtin.com/job/ux-researcher/12415045",
       "source": "Builtin",
       "postedAt": ""
     },
     {
-      "id": "Builtin-12449415",
-      "title": "Research Support, User Experience Research",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/research-support-user-experience-research/12449415",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12318999",
-      "title": "Director UX Research",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/director-ux-research/12318999",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-11154607",
-      "title": "Sr Lead UX Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/sr-lead-ux-researcher/11154607",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12296456",
-      "title": "Interaction Designer/User Researcher/Usability Tester",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/interaction-designer-user-researcher-usability-tester/12296456",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12461573",
-      "title": "User Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/user-researcher/12461573",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12145261",
-      "title": "Senior User Research Analyst",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/senior-user-research-analyst/12145261",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12319608",
-      "title": "Senior UX Researcher & Design (Remote)",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/senior-ux-researcher-design-remote/12319608",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12425787",
-      "title": "Design Research Engineer",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/design-research-engineer/12425787",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12238284",
-      "title": "Associate Director — AI UX Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "AI"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/associate-director-ai-ux-researcher/12238284",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-11965115",
-      "title": "UI/UX Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/ui-ux-researcher/11965115",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12451652",
-      "title": "Staff User Experience Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "staff",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/staff-user-experience-researcher/12451652",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12451620",
-      "title": "Senior UX Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/senior-ux-researcher/12451620",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12435891",
-      "title": "Senior Forward Deployed Design Researcher - Evinova (Remote)",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/senior-forward-deployed-design-researcher-evinova/12435891",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12271394",
-      "title": "Principal User Experience (UX) Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "staff",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/principal-user-experience-ux-researcher/12271394",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-11561592",
-      "title": "UX Designer / UX Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/ux-designer-ux-researcher/11561592",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12481507",
-      "title": "Staff UX Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "staff",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/staff-ux-researcher/12481507",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-9050216",
-      "title": "Senior CX/UX Researcher (AI-First Innovation for Tax & Accounting) – Hybrid  R0056376",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "AI"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/senior-cx-ux-researcher-ai-first-innovation-tax-accounting-hybrid-r0056376/9050216",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12390932",
-      "title": "Senior User Experience Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/senior-user-experience-researcher/12390932",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12421668",
-      "title": "Quantitative User Researcher & Behavioral Insights Lead",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Quantitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/quantitative-user-researcher-behavioral-insights-lead/12421668",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-10855395",
-      "title": "UX Product Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/ux-product-researcher/10855395",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-10783003",
-      "title": "User Researchers: Feedback On New Analysis Tools",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/user-researchers-feedback-new-analysis-tools/10783003",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-10644608",
+      "id": "Builtin-11829187",
       "title": "Principal Design Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
+      "company": "Athena Infonomics",
+      "location": "DL, IND; Delhi, New Delhi, Delhi, IND",
+      "region": "India",
+      "state": "",
+      "locationType": "remote",
       "seniority": "staff",
       "tags": [
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://builtin.com/job/design-researcher/10644608",
+      "url": "https://builtin.com/job/principal-design-researcher/11829187",
       "source": "Builtin",
       "postedAt": ""
     },
     {
-      "id": "Builtin-7367750",
-      "title": "Contract UX Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/contract-ux-researcher/7367750",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12382363",
-      "title": "Customer Research Operations Manager",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Research Ops"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/customer-research-operations-manager/12382363",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12134891",
-      "title": "Usability Designer",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/usability-designer/12134891",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-9888972",
-      "title": "Web Design and Usability (UX) Consultant",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/web-design-and-usability-ux-consultant/9888972",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-11739501",
-      "title": "Mixed-Methods Research Manager",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Mixed Methods"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/customer-experience-market-research-manager/11739501",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-11241326",
-      "title": "Senior User Experience (UX) Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
+      "id": "Builtin-11537856",
+      "title": "Senior UX Researcher",
+      "company": "Mudah",
+      "location": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, MYS",
+      "region": "APAC",
+      "state": "",
       "locationType": "onsite",
       "seniority": "senior",
       "tags": [
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://builtin.com/job/senior-user-experience-ux-researcher/11241326",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12515071",
-      "title": "Human Factors Specialist--aerospace",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/human-factors-specialist-aerospace/12515071",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12218998",
-      "title": "Freelance/ Design Researcher / Psycho-Aesthetics® Specialist",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/freelance-design-researcher-psycho-aesthetics-specialist/12218998",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12419779",
-      "title": "Lead Quantitative UX Researcher, Behavioral Data & Amplitude",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Quantitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/lead-quantitative-ux-researcher-behavioral-data-amplitude/12419779",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-11869765",
-      "title": "Sr. UX Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/sr-ux-researcher/11869765",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-11927843",
-      "title": "Senior User Experience Researcher (CONTRACT)",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/senior-user-experience-researcher/11927843",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-11473736",
-      "title": "Senior User Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/senior-user-researcher/11473736",
+      "url": "https://builtin.com/job/senior-ux-researcher/11537856",
       "source": "Builtin",
       "postedAt": ""
     },
     {
       "id": "Builtin-11122650",
       "title": "User Experience Researcher",
-      "company": "Unknown",
-      "location": "",
+      "company": "Arlo Technologies",
+      "location": "Irvine, CA, USA; Carlsbad, CA, USA; Milpitas, CA, USA",
       "region": "US",
-      "state": "US",
+      "state": "CA",
       "locationType": "onsite",
       "seniority": "mid",
       "tags": [
@@ -8301,64 +8063,30 @@
       "postedAt": ""
     },
     {
-      "id": "Builtin-11321925",
-      "title": "Senior Manager, User Experience Research",
-      "company": "Unknown",
-      "location": "",
+      "id": "Builtin-12357077",
+      "title": "UX Researcher",
+      "company": "Ecs",
+      "location": "Arlington, VA, USA",
       "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/senior-manager-user-experience-research/11321925",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-10915966",
-      "title": "UX Researcher I",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "junior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/user-research-associate-ux/10915966",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12042938",
-      "title": "UI/UX Researcher and Designer",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
+      "state": "VA",
       "locationType": "onsite",
       "seniority": "mid",
       "tags": [
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://builtin.com/job/ui-ux-researcher-and-designer/12042938",
+      "url": "https://builtin.com/job/ux-researcher/12357077",
       "source": "Builtin",
       "postedAt": ""
     },
     {
       "id": "Builtin-11374370",
       "title": "Senior UX Researcher, Mixed Methods",
-      "company": "Unknown",
-      "location": "",
+      "company": "Onxmaps, Inc.",
+      "location": "Bozeman, MT, USA; Missoula, MT, USA",
       "region": "US",
-      "state": "US",
-      "locationType": "onsite",
+      "state": "MT",
+      "locationType": "remote",
       "seniority": "senior",
       "tags": [
         "Mixed Methods"
@@ -8371,10 +8099,10 @@
     {
       "id": "Builtin-11949250",
       "title": "Human Factors Usability Researcher & Evaluator",
-      "company": "Unknown",
-      "location": "",
+      "company": "Torch Technologies, Inc.",
+      "location": "Huntsville, AL, USA",
       "region": "US",
-      "state": "US",
+      "state": "AL",
       "locationType": "onsite",
       "seniority": "mid",
       "tags": [
@@ -8386,12 +8114,46 @@
       "postedAt": ""
     },
     {
+      "id": "Builtin-10673497",
+      "title": "Senior Human Factors Engineering (UX/HCI, GUI Design)",
+      "company": "Groundwater Modelling Decision Support Initiative (gmdsi)",
+      "location": "Ottawa, ON, CAN",
+      "region": "Canada",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/senior-human-factors-engineering-ux-hci-gui-design/10673497",
+      "source": "Builtin",
+      "postedAt": ""
+    },
+    {
+      "id": "Builtin-10669313",
+      "title": "Senior Human Factors Engineering (UX/HCI, GUI Design)",
+      "company": "General Dynamics Mission Systems",
+      "location": "Ottawa, ON, CAN",
+      "region": "Canada",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/senior-human-factors-engineering-ux-hci-gui-design/10669313",
+      "source": "Builtin",
+      "postedAt": ""
+    },
+    {
       "id": "Builtin-9989733",
       "title": "Sr. UX Researcher I",
-      "company": "Unknown",
-      "location": "",
+      "company": "Yum! Brands",
+      "location": "Plano, TX, USA",
       "region": "US",
-      "state": "US",
+      "state": "TX",
       "locationType": "onsite",
       "seniority": "senior",
       "tags": [
@@ -8403,80 +8165,63 @@
       "postedAt": ""
     },
     {
-      "id": "Builtin-9793701",
-      "title": "Teach Portals Usability",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
+      "id": "Builtin-12230339",
+      "title": "Senior UX Designer (Research & Prototyping)",
+      "company": "Epignosis Learning Technologies",
+      "location": "Athens, GRC",
+      "region": "Europe",
+      "state": "",
       "locationType": "onsite",
-      "seniority": "mid",
+      "seniority": "senior",
       "tags": [
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://builtin.com/job/teach-portals-usability/9793701",
+      "url": "https://builtin.com/job/senior-ux-designer-research-prototyping/12230339",
       "source": "Builtin",
       "postedAt": ""
     },
     {
-      "id": "Builtin-8293567",
-      "title": "User Researcher [Contract]",
-      "company": "Unknown",
-      "location": "",
+      "id": "Builtin-11141116",
+      "title": "Sr Lead UX Researcher",
+      "company": "Cox Automotive Inc.",
+      "location": "Atlanta, GA, USA",
       "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/user-researcher-contract/8293567",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-11604792",
-      "title": "UX Researcher/ Human Factors Designer (Cognitive Systems Engineer)",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/ux-researcher-human-factors-designer-cognitive-systems-engineer/11604792",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-12236171",
-      "title": "Director, User Research",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
+      "state": "GA",
       "locationType": "onsite",
       "seniority": "lead",
       "tags": [
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://builtin.com/job/director-user-research/12236171",
+      "url": "https://builtin.com/job/sr-lead-ux-researcher/11141116",
+      "source": "Builtin",
+      "postedAt": ""
+    },
+    {
+      "id": "Builtin-10464767",
+      "title": "User Researcher",
+      "company": "Methods",
+      "location": "London, Greater London, England, GBR; Sheffield, South Yorkshire, England, GBR; Birmingham, West Midlands, England, GBR; Manchester, Greater Manchester, England, GBR",
+      "region": "UK & Ireland",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/user-researcher/10464767",
       "source": "Builtin",
       "postedAt": ""
     },
     {
       "id": "Builtin-12332817",
       "title": "Senior Managing Consultant (Human Factors)",
-      "company": "Unknown",
-      "location": "",
+      "company": "Engineering Systems Inc. (esi)",
+      "location": "Ann Arbor, MI, USA",
       "region": "US",
-      "state": "US",
+      "state": "MI",
       "locationType": "onsite",
       "seniority": "senior",
       "tags": [
@@ -8488,29 +8233,46 @@
       "postedAt": ""
     },
     {
-      "id": "Builtin-12365785",
-      "title": "Design Researcher: Data Strategist",
-      "company": "Unknown",
-      "location": "",
+      "id": "Builtin-8146361",
+      "title": "User Experience Researcher",
+      "company": "Groupe Iliad",
+      "location": "Santa Clara, CA, USA",
       "region": "US",
-      "state": "US",
+      "state": "CA",
       "locationType": "onsite",
       "seniority": "mid",
       "tags": [
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://builtin.com/job/design-researcher-data-strategist/12365785",
+      "url": "https://builtin.com/job/user-experience-researcher/8146361",
+      "source": "Builtin",
+      "postedAt": ""
+    },
+    {
+      "id": "Builtin-11964993",
+      "title": "Senior User Researcher",
+      "company": "Novartis",
+      "location": "Grania, Barcelos, Braga, PRT",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/senior-user-researcher/11964993",
       "source": "Builtin",
       "postedAt": ""
     },
     {
       "id": "Builtin-12352307",
       "title": "Human Factors Engineer",
-      "company": "Unknown",
-      "location": "",
+      "company": "University OF Maryland, College Park",
+      "location": "College Park, MD, USA",
       "region": "US",
-      "state": "US",
+      "state": "MD",
       "locationType": "onsite",
       "seniority": "mid",
       "tags": [
@@ -8522,12 +8284,46 @@
       "postedAt": ""
     },
     {
+      "id": "Builtin-11816779",
+      "title": "Senior User Researcher",
+      "company": "Fever",
+      "location": "Madrid, Comunidad de Madrid, ESP",
+      "region": "Europe",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/senior-user-researcher/11816779",
+      "source": "Builtin",
+      "postedAt": ""
+    },
+    {
+      "id": "Builtin-8434714",
+      "title": "Senior Human Factors Consultant",
+      "company": "Rimkus Consulting Group",
+      "location": "United States",
+      "region": "US",
+      "state": "Remote",
+      "locationType": "remote",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/senior-human-factors-consultant/8434714",
+      "source": "Builtin",
+      "postedAt": ""
+    },
+    {
       "id": "Builtin-11728188",
       "title": "Senior Games User Researcher",
-      "company": "Unknown",
-      "location": "",
+      "company": "Tencent",
+      "location": "Los Angeles, CA, USA",
       "region": "US",
-      "state": "US",
+      "state": "CA",
       "locationType": "onsite",
       "seniority": "senior",
       "tags": [
@@ -8556,63 +8352,12 @@
       "postedAt": ""
     },
     {
-      "id": "Builtin-8434714",
-      "title": "Senior Human Factors Consultant",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/senior-human-factors-consultant/8434714",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-7689659",
-      "title": "Software Systems Engineer - IV/Senior UX Researcher",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/software-systems-engineer-iv-senior-ux-researcher/7689659",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-11217306",
-      "title": "Human Factors Engineer Senior",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/human-factors-engineer-senior/11217306",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
       "id": "Builtin-11217124",
       "title": "Senior UX Researcher, Qualitative",
-      "company": "Unknown",
-      "location": "",
+      "company": "Suno (suno.com)",
+      "location": "Los Angeles, CA, USA",
       "region": "US",
-      "state": "US",
+      "state": "CA",
       "locationType": "onsite",
       "seniority": "senior",
       "tags": [
@@ -8624,29 +8369,29 @@
       "postedAt": ""
     },
     {
-      "id": "Builtin-11024001",
-      "title": "Sr. Director, User Experience Research & Design",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
+      "id": "Builtin-11207050",
+      "title": "Senior UX Researcher",
+      "company": "Coorb",
+      "location": "Jeddah, SAU",
+      "region": "Rest of World",
+      "state": "",
       "locationType": "onsite",
-      "seniority": "lead",
+      "seniority": "senior",
       "tags": [
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://builtin.com/job/sr-director-user-experience-paze/11024001",
+      "url": "https://builtin.com/job/senior-ux-researcher/11207050",
       "source": "Builtin",
       "postedAt": ""
     },
     {
       "id": "Builtin-8562496",
       "title": "Senior UX Researcher & Strategist",
-      "company": "Unknown",
-      "location": "",
+      "company": "Thrive (thrivethinking.com)",
+      "location": "Atlanta, GA, USA",
       "region": "US",
-      "state": "US",
+      "state": "GA",
       "locationType": "onsite",
       "seniority": "senior",
       "tags": [
@@ -8660,10 +8405,10 @@
     {
       "id": "Builtin-10636416",
       "title": "Product Designer (User Research &  Interaction Design)",
-      "company": "Unknown",
-      "location": "",
+      "company": "Ladders",
+      "location": "New York, NY, USA",
       "region": "US",
-      "state": "US",
+      "state": "NY",
       "locationType": "onsite",
       "seniority": "mid",
       "tags": [
@@ -8677,10 +8422,10 @@
     {
       "id": "Builtin-11893517",
       "title": "Junior Human Factors Engineer-26-00079L",
-      "company": "Unknown",
-      "location": "",
+      "company": "Mba Consulting Services, Inc. (mba Csi)",
+      "location": "Merrifield, VA, USA",
       "region": "US",
-      "state": "US",
+      "state": "VA",
       "locationType": "onsite",
       "seniority": "junior",
       "tags": [
@@ -8688,23 +8433,6 @@
       ],
       "salary": "",
       "url": "https://builtin.com/job/junior-human-factors-engineer-26-00079l/11893517",
-      "source": "Builtin",
-      "postedAt": ""
-    },
-    {
-      "id": "Builtin-7699788",
-      "title": "Senior Human Factors Engineer",
-      "company": "Unknown",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/human-factors-engineer/7699788",
       "source": "Builtin",
       "postedAt": ""
     },
