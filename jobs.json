@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T23:42:46Z",
-  "count": 496,
+  "updated": "2026-12-06T05:12:52Z",
+  "count": 493,
   "roles": [
     {
       "id": "Builtin-12901958",
@@ -6444,57 +6444,6 @@
       "url": "https://boards.greenhouse.io/intrinsicrobotics/jobs/6219429004?gh_jid=6219429004",
       "source": "Greenhouse",
       "postedAt": "2026-10-08T00:52:11-04:00"
-    },
-    {
-      "id": "Smartrecruiters-744000153964329",
-      "title": "Senior UX Researcher",
-      "company": "Carousell Group",
-      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, my",
-      "region": "APAC",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://jobs.smartrecruiters.com/carousellgroup/744000153964329",
-      "source": "Smartrecruiters",
-      "postedAt": "2026-10-07T02:57:58.872000+00:00"
-    },
-    {
-      "id": "Builtin-11537856",
-      "title": "Senior UX Researcher",
-      "company": "Mudah",
-      "location": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, MYS",
-      "region": "APAC",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/senior-ux-researcher/11537856",
-      "source": "Builtin",
-      "postedAt": "2026-10-07T00:00:00+00:00"
-    },
-    {
-      "id": "Taleo-8513",
-      "title": "UI/UX Researcher/Designer",
-      "company": "Dcs Corporation",
-      "location": "Ridgecrest, CA, California",
-      "region": "US",
-      "state": "CA",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://phh.tbe.taleo.net/phh04/ats/careers/v2/viewRequisition?org=DCSCORP2&cws=37&rid=8513",
-      "source": "Taleo",
-      "postedAt": "2026-10-07T00:00:00"
     },
     {
       "id": "Avature-46444",
