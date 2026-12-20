@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T03:08:40Z",
-  "count": 491,
+  "updated": "2026-12-20T11:29:05Z",
+  "count": 490,
   "roles": [
     {
       "id": "Greenhouse-8498417",
@@ -1958,23 +1958,6 @@
       "postedAt": "2026-12-10T05:43:30.377000+00:00"
     },
     {
-      "id": "Builtin-13154683",
-      "title": "User Researcher (Talent Pool)",
-      "company": "Dkatalis",
-      "location": "DKI Jakarta, IDN",
-      "region": "APAC",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/user-researcher-talent-pool/13154683",
-      "source": "Builtin",
-      "postedAt": "2026-12-10T00:00:00+00:00"
-    },
-    {
       "id": "Phenom-2032897",
       "title": "Lead User Experience Researcher",
       "company": "Cisco",
@@ -2057,6 +2040,23 @@
       "salary": "",
       "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Sr-Human-Factors-Engineer-I_R0057043-1",
       "source": "Workday",
+      "postedAt": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "Builtin-13154683",
+      "title": "User Researcher (Talent Pool)",
+      "company": "Dkatalis",
+      "location": "DKI Jakarta, IDN",
+      "region": "APAC",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://builtin.com/job/user-researcher-talent-pool/13154683",
+      "source": "Builtin",
       "postedAt": "2026-12-10T00:00:00+00:00"
     },
     {
@@ -6308,23 +6308,6 @@
       "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/9672",
       "source": "Oracle",
       "postedAt": "2026-10-22T00:00:00"
-    },
-    {
-      "id": "Icims-2651",
-      "title": "Human Factors Managing Scientist (M.S. or Ph.D.)",
-      "company": "Exponent Inc.",
-      "location": "Chicago, IL, US",
-      "region": "US",
-      "state": "IL",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://careers-exponent.icims.com/jobs/2651/human-factors-managing-scientist-%28m.s.-or-ph.d.%29/job?in_iframe=1",
-      "source": "Icims",
-      "postedAt": "2026-10-21T04:00:00+00:00"
     },
     {
       "id": "Avature-46444",
