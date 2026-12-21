@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T21:00:01Z",
-  "count": 479,
+  "updated": "2026-12-21T03:30:08Z",
+  "count": 477,
   "roles": [
     {
       "id": "Builtin-13798347",
@@ -6087,40 +6087,6 @@
       "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98191",
       "source": "Oracle",
       "postedAt": "2026-10-23T00:00:00"
-    },
-    {
-      "id": "Builtin-11816779",
-      "title": "Senior User Researcher",
-      "company": "Fever",
-      "location": "Madrid, Comunidad de Madrid, ESP",
-      "region": "Europe",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://builtin.com/job/senior-user-researcher/11816779",
-      "source": "Builtin",
-      "postedAt": "2026-10-22T00:00:00+00:00"
-    },
-    {
-      "id": "Oracle-ecqf.fa.em2.oraclecloud.com:9672",
-      "title": "Consultant/Senior Research Executive - (Qual/Mixed Methods/Behavioural Science)",
-      "company": "Ipsos",
-      "location": "London, England, United Kingdom; Edinburgh, Scotland, United Kingdom; Manchester, England, United Kingdom",
-      "region": "UK & Ireland",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Mixed Methods"
-      ],
-      "salary": "",
-      "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/9672",
-      "source": "Oracle",
-      "postedAt": "2026-10-22T00:00:00"
     },
     {
       "id": "Avature-46444",
