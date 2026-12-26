@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-26T12:15:44Z",
-  "count": 484,
+  "updated": "2026-12-26T21:17:50Z",
+  "count": 487,
   "roles": [
+    {
+      "id": "Eures-NjM4MjgwYTQtMGNhNS01MzdiLWUwNjMtNjg5M2IyMGFhMGVjIDQy",
+      "title": "Senior Usability Designer- Inovation Projects",
+      "company": "Unknown",
+      "location": "Zuidoost-Noord-Brabant, Noord-Brabant, Netherlands",
+      "region": "Europe",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjM4MjgwYTQtMGNhNS01MzdiLWUwNjMtNjg5M2IyMGFhMGVjIDQy?lang=en",
+      "source": "Eures",
+      "postedAt": "2026-12-26T03:14:01.442000"
+    },
     {
       "id": "Eures-NjM2ZTYyY2ItNDA1Ni01YjlmLWUwNjMtNjg5M2IyMGE5NjA5IDQy",
       "title": "Medior Usability Engineer (14771)",
@@ -18,6 +35,23 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjM2ZTYyY2ItNDA1Ni01YjlmLWUwNjMtNjg5M2IyMGE5NjA5IDQy?lang=en",
       "source": "Eures",
       "postedAt": "2026-12-25T03:13:28.174000"
+    },
+    {
+      "id": "Bundesagentur-10001-1004204482-S",
+      "title": "Human Factors Engineer / Industrial Designer (d/f/m) für AIRBUS Defence and Space",
+      "company": "Simplexx Gmbh",
+      "location": "85077 Manching, Bayern, Deutschland",
+      "region": "Europe",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004204482-S",
+      "source": "Bundesagentur",
+      "postedAt": "2026-12-25T00:00:00"
     },
     {
       "id": "Teamtailor-8944870",
@@ -207,6 +241,57 @@
       "postedAt": "2026-12-23T00:00:00+00:00"
     },
     {
+      "id": "Workday-bmo.wd3.myworkdayjobs.com/job/Toronto-ON-CAN/Director--UX-Research--Insights---Experience-Performance_R260034238",
+      "title": "Director, UX Research, Insights & Experience Performance",
+      "company": "Bmo",
+      "location": "Toronto, ON, CAN",
+      "region": "Canada",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://bmo.wd3.myworkdayjobs.com/external/job/Toronto-ON-CAN/Director--UX-Research--Insights---Experience-Performance_R260034238",
+      "source": "Workday",
+      "postedAt": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-wk.wd3.myworkdayjobs.com/job/ITA---Milan-Via-Bisceglie/Senior-UX-CX-Researcher-with-Italian_R0061293",
+      "title": "Senior UX/CX Researcher with Italian",
+      "company": "Wolters Kluwer",
+      "location": "ITA - Milan, Via Bisceglie",
+      "region": "Europe",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://wk.wd3.myworkdayjobs.com/external/job/ITA---Milan-Via-Bisceglie/Senior-UX-CX-Researcher-with-Italian_R0061293",
+      "source": "Workday",
+      "postedAt": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "id": "Quickin-6b2a8f3efb75b2001317c9b5",
+      "title": "Senior UX Researcher",
+      "company": "Rox Partner",
+      "location": "São Paulo, BR",
+      "region": "Rest of World",
+      "state": "",
+      "locationType": "remote",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://jobs.quickin.io/roxpartner/jobs/6b2a8f3efb75b2001317c9b5",
+      "source": "Quickin",
+      "postedAt": "2026-12-22T14:54:54.489000+00:00"
+    },
+    {
       "id": "Greenhouse-4565632009",
       "title": "Education User Researcher",
       "company": "Really Great Reading",
@@ -326,6 +411,40 @@
       "postedAt": "2026-12-22T03:14:09.552000"
     },
     {
+      "id": "Greeting-227870",
+      "title": "Global User Researcher",
+      "company": "Cj올리브영",
+      "location": "대한민국 서울특별시 용산구 한강대로 372",
+      "region": "Rest of World",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://oliveyoung.career.greetinghr.com/o/227870",
+      "source": "Greeting",
+      "postedAt": "2026-12-22T01:38:02+00:00"
+    },
+    {
+      "id": "Greeting-211278",
+      "title": "User Researcher",
+      "company": "Cj올리브영",
+      "location": "대한민국 서울특별시 용산구 한강대로 372",
+      "region": "Rest of World",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://oliveyoung.career.greetinghr.com/o/211278",
+      "source": "Greeting",
+      "postedAt": "2026-12-22T01:37:37+00:00"
+    },
+    {
       "id": "Ashby-315c8587-7e4f-4740-82e4-edfdc14b8cef",
       "title": "Staff / Principal UX Researcher",
       "company": "Odyssey",
@@ -373,40 +492,6 @@
       ],
       "salary": "",
       "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-San-Bruno---850-Cherry-CA-San-Bruno-Home-Office/XMLNAME--USA--Distinguished--Design-Researcher_R-2742086-1",
-      "source": "Workday",
-      "postedAt": "2026-12-22T00:00:00+00:00"
-    },
-    {
-      "id": "Workday-bmo.wd3.myworkdayjobs.com/job/Toronto-ON-CAN/Director--UX-Research--Insights---Experience-Performance_R260034238",
-      "title": "Director, UX Research, Insights & Experience Performance",
-      "company": "Bmo",
-      "location": "Toronto, ON, CAN",
-      "region": "Canada",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://bmo.wd3.myworkdayjobs.com/external/job/Toronto-ON-CAN/Director--UX-Research--Insights---Experience-Performance_R260034238",
-      "source": "Workday",
-      "postedAt": "2026-12-22T00:00:00+00:00"
-    },
-    {
-      "id": "Workday-wk.wd3.myworkdayjobs.com/job/ITA---Milan-Via-Bisceglie/Senior-UX-CX-Researcher-with-Italian_R0061293",
-      "title": "Senior UX/CX Researcher with Italian",
-      "company": "Wolters Kluwer",
-      "location": "ITA - Milan, Via Bisceglie",
-      "region": "Europe",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://wk.wd3.myworkdayjobs.com/external/job/ITA---Milan-Via-Bisceglie/Senior-UX-CX-Researcher-with-Italian_R0061293",
       "source": "Workday",
       "postedAt": "2026-12-22T00:00:00+00:00"
     },
@@ -955,23 +1040,6 @@
       "postedAt": "2026-12-18T00:00:00+00:00"
     },
     {
-      "id": "Workday-lbg.wd3.myworkdayjobs.com/job/Birmingham/Senior-Design-Researcher--6-month-FTC-_168350",
-      "title": "Senior Design Researcher (6 month FTC)",
-      "company": "Lloyds Banking Group",
-      "location": "Birmingham | Bristol | Edinburgh",
-      "region": "UK & Ireland",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://lbg.wd3.myworkdayjobs.com/lbg_careers/job/Birmingham/Senior-Design-Researcher--6-month-FTC-_168350-2",
-      "source": "Workday",
-      "postedAt": "2026-12-18T00:00:00+00:00"
-    },
-    {
       "id": "Workday-boeing.wd1.myworkdayjobs.com/job/USA---Everett-WA/Senior-Human-Factors-Engineer-_JR2026524346",
       "title": "Senior Human Factors Engineer – AI Specialist",
       "company": "Boeing",
@@ -985,6 +1053,23 @@
       ],
       "salary": "",
       "url": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Everett-WA/Senior-Human-Factors-Engineer-_JR2026524346-1",
+      "source": "Workday",
+      "postedAt": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "Workday-lbg.wd3.myworkdayjobs.com/job/Birmingham/Senior-Design-Researcher--6-month-FTC-_168350",
+      "title": "Senior Design Researcher (6 month FTC)",
+      "company": "Lloyds Banking Group",
+      "location": "Birmingham | Bristol | Edinburgh",
+      "region": "UK & Ireland",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://lbg.wd3.myworkdayjobs.com/lbg_careers/job/Birmingham/Senior-Design-Researcher--6-month-FTC-_168350-2",
       "source": "Workday",
       "postedAt": "2026-12-18T00:00:00+00:00"
     },
@@ -1686,23 +1771,6 @@
       "postedAt": "2026-12-15T00:00:00+00:00"
     },
     {
-      "id": "Workday-cibc.wd3.myworkdayjobs.com/job/Toronto-ON/Senior-User-Research-Consultant_2625820",
-      "title": "Senior User Research Consultant",
-      "company": "Cibc",
-      "location": "Toronto, ON",
-      "region": "Canada",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Senior-User-Research-Consultant_2625820",
-      "source": "Workday",
-      "postedAt": "2026-12-15T00:00:00+00:00"
-    },
-    {
       "id": "Builtin-13353651",
       "title": "UX Researcher (Internship)",
       "company": "Mau Kerja Indonesia",
@@ -2143,23 +2211,6 @@
       "url": "https://jobs.nordicinvestin.se/jobs/8871302-ux-researcher-industrial-maintenance",
       "source": "Teamtailor",
       "postedAt": "2026-12-11T10:23:12+01:00"
-    },
-    {
-      "id": "Eures-NjQzNzkwNSAxMjE",
-      "title": "Senior UX Research Analyst",
-      "company": "Ericsson AB",
-      "location": "Stockholms län, Stockholm, Sweden",
-      "region": "Europe",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQzNzkwNSAxMjE?lang=en",
-      "source": "Eures",
-      "postedAt": "2026-12-11T09:26:00.285000"
     },
     {
       "id": "Builtin-13164594",
@@ -2672,6 +2723,23 @@
       "postedAt": "2026-12-09T09:03:53.623000+00:00"
     },
     {
+      "id": "Workday-amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Senior-Manager-Human-Factors---Usability-Engineering_R-263498",
+      "title": "Senior Manager Human Factors & Usability Engineering",
+      "company": "Amgen",
+      "location": "US - California - Thousand Oaks | US - Massachusetts - Cambridge",
+      "region": "US",
+      "state": "CA",
+      "locationType": "onsite",
+      "seniority": "lead",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/US---California---Thousand-Oaks/Senior-Manager-Human-Factors---Usability-Engineering_R-263498",
+      "source": "Workday",
+      "postedAt": "2026-12-09T00:00:00+00:00"
+    },
+    {
       "id": "Workday-walmart.wd504.myworkdayjobs.com/job/USA-221-River-St-NJ-HOBOKEN-Home-Office/XMLNAME--USA--Senior--Design-Researcher_R-2705596",
       "title": "(USA) Senior, Design Researcher",
       "company": "Walmart",
@@ -2702,23 +2770,6 @@
       ],
       "salary": "",
       "url": "https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Lead--User-Intelligence-Research-Operations--Manager-IC-_R1006736-1",
-      "source": "Workday",
-      "postedAt": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "Workday-amgen.wd1.myworkdayjobs.com/job/US---California---Thousand-Oaks/Senior-Manager-Human-Factors---Usability-Engineering_R-263498",
-      "title": "Senior Manager Human Factors & Usability Engineering",
-      "company": "Amgen",
-      "location": "US - California - Thousand Oaks | US - Massachusetts - Cambridge",
-      "region": "US",
-      "state": "CA",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/US---California---Thousand-Oaks/Senior-Manager-Human-Factors---Usability-Engineering_R-263498",
       "source": "Workday",
       "postedAt": "2026-12-09T00:00:00+00:00"
     },
@@ -4712,6 +4763,23 @@
       "postedAt": "2026-11-19T01:40:00"
     },
     {
+      "id": "Workday-umd.wd115.myworkdayjobs.com/job/University-of-Maryland-College-Park/Human-Factors-Engineer_JR105484",
+      "title": "Human Factors Engineer",
+      "company": "University OF Maryland, College Park",
+      "location": "University of Maryland College Park",
+      "region": "US",
+      "state": "MD",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://umd.wd115.myworkdayjobs.com/UMCP/job/University-of-Maryland-College-Park/Human-Factors-Engineer_JR105484",
+      "source": "Workday",
+      "postedAt": "2026-11-19T00:00:00+00:00"
+    },
+    {
       "id": "Builtin-12338033",
       "title": "Sr. UX Researcher (UXR-2-112026)",
       "company": "Koru UX Design",
@@ -4725,23 +4793,6 @@
       ],
       "salary": "",
       "url": "https://builtin.com/job/sr-ux-researcher-uxr-2-112026/12338033",
-      "source": "Builtin",
-      "postedAt": "2026-11-19T00:00:00+00:00"
-    },
-    {
-      "id": "Builtin-12352307",
-      "title": "Human Factors Engineer",
-      "company": "University OF Maryland, College Park",
-      "location": "College Park, MD, USA",
-      "region": "US",
-      "state": "MD",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "$90k to $160k",
-      "url": "https://builtin.com/job/human-factors-engineer/12352307",
       "source": "Builtin",
       "postedAt": "2026-11-19T00:00:00+00:00"
     },
@@ -4795,23 +4846,6 @@
       "url": "https://job-boards.greenhouse.io/neteasegames/jobs/5299255007",
       "source": "Greenhouse",
       "postedAt": "2026-11-18T04:49:56-05:00"
-    },
-    {
-      "id": "Smartrecruiters-744000162191019",
-      "title": "UX/User Researcher_PT",
-      "company": "Bosch Group",
-      "location": "Shanghai, Shanghai, cn",
-      "region": "APAC",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162191019",
-      "source": "Smartrecruiters",
-      "postedAt": "2026-11-18T00:50:22.267000+00:00"
     },
     {
       "id": "Clearcompany-3cbb4489-412f-5c6c-b2d6-736428a16144",
@@ -4948,6 +4982,23 @@
       "url": "https://jobs.ashbyhq.com/finni-health/af74b9b7-e1da-48d6-a026-8ed82c6f344a",
       "source": "Ashby",
       "postedAt": "2026-11-16T23:25:06.299000+00:00"
+    },
+    {
+      "id": "Dvinci-jobs.krones.group/45830",
+      "title": "Praktikant (m/w/d)* Psychologie, Human Factors, Ergonomie im Krones Design Lab",
+      "company": "Krones AG",
+      "location": "Regensburg (TechBase), Germany",
+      "region": "Europe",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://jobs.krones.group/de/jobs/57155/praktikant-mwd-psychologie-human-factors-ergonomie-im-krones-design-lab",
+      "source": "Dvinci",
+      "postedAt": "2026-11-16T23:00:00+00:00"
     },
     {
       "id": "Workable-BA86899476",
@@ -6038,23 +6089,6 @@
       "postedAt": "2026-10-29T23:07:35.842000+00:00"
     },
     {
-      "id": "Amazon-10587475",
-      "title": "Sr. UX Product Researcher, AWS Region Services",
-      "company": "Amazon",
-      "location": "New York, New York, USA",
-      "region": "US",
-      "state": "NY",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://www.amazon.jobs/en/jobs/10587475/sr-ux-product-researcher-aws-region-services",
-      "source": "Amazon",
-      "postedAt": "2026-10-29T00:00:00"
-    },
-    {
       "id": "Amazon-10592767",
       "title": "UX Researcher Intern – Summer 2027",
       "company": "Amazon",
@@ -6191,6 +6225,23 @@
       "postedAt": ""
     },
     {
+      "id": "Brassring-25397/623431",
+      "title": "UX Research Intern",
+      "company": "Deltek",
+      "location": "US-Herndon-VA, US-Tampa-FL",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "junior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25397&siteid=5259&PageType=JobDetails&jobid=623431",
+      "source": "Brassring",
+      "postedAt": ""
+    },
+    {
       "id": "Hrmos-timee:16822514041183192056708",
       "title": "Design Researcher /デザインリサーチャー",
       "company": "株式会社タイミー",
@@ -6259,6 +6310,23 @@
       "postedAt": ""
     },
     {
+      "id": "Manatal-L95VV38Y",
+      "title": "UX Designer & Researcher",
+      "company": "Cloud Counselage Pvt Ltd",
+      "location": "Mumbai, Maharashtra, India",
+      "region": "India",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://www.careers-page.com/cloud-counselage-pvt-ltd/job/L95VV38Y",
+      "source": "Manatal",
+      "postedAt": ""
+    },
+    {
       "id": "Manatal-QY6YX739",
       "title": "Senior UX Researcher",
       "company": "Dikshatek",
@@ -6289,6 +6357,23 @@
       ],
       "salary": "",
       "url": "https://www.careers-page.com/finaccel/job/L9V84WYY",
+      "source": "Manatal",
+      "postedAt": ""
+    },
+    {
+      "id": "Manatal-Y67V8X55",
+      "title": "Usability Tester",
+      "company": "Esrhealthcare And Exec Staff Recruiters",
+      "location": "",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://www.careers-page.com/esr-healthcare/job/Y67V8X55",
       "source": "Manatal",
       "postedAt": ""
     },
@@ -6412,6 +6497,40 @@
       "postedAt": ""
     },
     {
+      "id": "Manatal-3WW8RXW",
+      "title": "Diseñador UX - Researcher",
+      "company": "Xperience Design",
+      "location": "Medellín, Antioquia, Colombia",
+      "region": "Rest of World",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://www.careers-page.com/xperience-design/job/3WW8RXW",
+      "source": "Manatal",
+      "postedAt": ""
+    },
+    {
+      "id": "Manatal-QX3Y59WY",
+      "title": "Remote UX Researcher - Colombia",
+      "company": "Wolf Recruiter Company",
+      "location": "",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://www.careers-page.com/wolf-recruiter/job/QX3Y59WY",
+      "source": "Manatal",
+      "postedAt": ""
+    },
+    {
       "id": "Manatal-QW394RV9",
       "title": "Senior Consultant  Human Factors",
       "company": "Virtue Talent Pty Ltd",
@@ -6442,74 +6561,6 @@
       ],
       "salary": "",
       "url": "https://www.careers-page.com/virtue-talent/job/X4774Y",
-      "source": "Manatal",
-      "postedAt": ""
-    },
-    {
-      "id": "Manatal-QX3Y59WY",
-      "title": "Remote UX Researcher - Colombia",
-      "company": "Wolf Recruiter Company",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://www.careers-page.com/wolf-recruiter/job/QX3Y59WY",
-      "source": "Manatal",
-      "postedAt": ""
-    },
-    {
-      "id": "Manatal-3WW8RXW",
-      "title": "Diseñador UX - Researcher",
-      "company": "Xperience Design",
-      "location": "Medellín, Antioquia, Colombia",
-      "region": "Rest of World",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://www.careers-page.com/xperience-design/job/3WW8RXW",
-      "source": "Manatal",
-      "postedAt": ""
-    },
-    {
-      "id": "Manatal-L95VV38Y",
-      "title": "UX Designer & Researcher",
-      "company": "Cloud Counselage Pvt Ltd",
-      "location": "Mumbai, Maharashtra, India",
-      "region": "India",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://www.careers-page.com/cloud-counselage-pvt-ltd/job/L95VV38Y",
-      "source": "Manatal",
-      "postedAt": ""
-    },
-    {
-      "id": "Manatal-Y67V8X55",
-      "title": "Usability Tester",
-      "company": "Esrhealthcare And Exec Staff Recruiters",
-      "location": "",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://www.careers-page.com/esr-healthcare/job/Y67V8X55",
       "source": "Manatal",
       "postedAt": ""
     },
@@ -6990,7 +7041,7 @@
       "postedAt": ""
     },
     {
-      "id": "Successfactors-1379504255",
+      "id": "Successfactors-1379504355",
       "title": "UX Researcher - Consumer Experience",
       "company": "Allegro Sp. Z O.o.",
       "location": "Kraków, PL, 31-503",
@@ -7002,7 +7053,7 @@
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://careers.allegro.eu/job/Krak%C3%B3w-UX-Researcher-Consumer-Experience-31-503/1379504255/",
+      "url": "https://careers.allegro.eu/job/Krak%C3%B3w-UX-Researcher-Consumer-Experience-31-503/1379504355/",
       "source": "Successfactors",
       "postedAt": ""
     },
@@ -7024,23 +7075,6 @@
       "postedAt": ""
     },
     {
-      "id": "Successfactors-1376512855",
-      "title": "Project Manager - User studies / Research operations",
-      "company": "Wipro Limited",
-      "location": "Los Angeles, USA-CA, US, 90001",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "lead",
-      "tags": [
-        "Research Ops"
-      ],
-      "salary": "",
-      "url": "https://careers.wipro.com/job/Los-Angeles-Project-Manager-User-studies-Research-operations-USA-90001/1376512855/",
-      "source": "Successfactors",
-      "postedAt": ""
-    },
-    {
       "id": "Successfactors-1378313255",
       "title": "DESIGN RESEARCHER L1",
       "company": "Wipro Limited",
@@ -7058,19 +7092,19 @@
       "postedAt": ""
     },
     {
-      "id": "Successfactors-1469242333",
-      "title": "User Researcher - Consultant - AI & Digital Factory",
-      "company": "Capgemini Service Sas",
-      "location": "London, GB",
-      "region": "UK & Ireland",
-      "state": "",
+      "id": "Successfactors-1376512855",
+      "title": "Project Manager - User studies / Research operations",
+      "company": "Wipro Limited",
+      "location": "Los Angeles, USA-CA, US, 90001",
+      "region": "US",
+      "state": "US",
       "locationType": "onsite",
-      "seniority": "mid",
+      "seniority": "lead",
       "tags": [
-        "AI"
+        "Research Ops"
       ],
       "salary": "",
-      "url": "https://careers.capgemini.com/job/London-User-Researcher-Consultant-AI-&-Digital-Factory/1469242333/",
+      "url": "https://careers.wipro.com/job/Los-Angeles-Project-Manager-User-studies-Research-operations-USA-90001/1376512855/",
       "source": "Successfactors",
       "postedAt": ""
     },
@@ -7109,19 +7143,19 @@
       "postedAt": ""
     },
     {
-      "id": "Successfactors-1469242433",
-      "title": "Junior User Researcher - Associate Consultant - AI & Digital Factory",
+      "id": "Successfactors-1469242333",
+      "title": "User Researcher - Consultant - AI & Digital Factory",
       "company": "Capgemini Service Sas",
       "location": "London, GB",
       "region": "UK & Ireland",
       "state": "",
       "locationType": "onsite",
-      "seniority": "junior",
+      "seniority": "mid",
       "tags": [
         "AI"
       ],
       "salary": "",
-      "url": "https://careers.capgemini.com/job/London-Junior-User-Researcher-Associate-Consultant-AI-&-Digital-Factory/1469242433/",
+      "url": "https://careers.capgemini.com/job/London-User-Researcher-Consultant-AI-&-Digital-Factory/1469242333/",
       "source": "Successfactors",
       "postedAt": ""
     },
@@ -7139,6 +7173,23 @@
       ],
       "salary": "",
       "url": "https://careers.capgemini.com/job/London-Senior-User-Researcher-%28SC-Eligible%29-Senior-Consultant-AI-&-Digital-Factory/1469242633/",
+      "source": "Successfactors",
+      "postedAt": ""
+    },
+    {
+      "id": "Successfactors-1469242433",
+      "title": "Junior User Researcher - Associate Consultant - AI & Digital Factory",
+      "company": "Capgemini Service Sas",
+      "location": "London, GB",
+      "region": "UK & Ireland",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "junior",
+      "tags": [
+        "AI"
+      ],
+      "salary": "",
+      "url": "https://careers.capgemini.com/job/London-Junior-User-Researcher-Associate-Consultant-AI-&-Digital-Factory/1469242433/",
       "source": "Successfactors",
       "postedAt": ""
     },
@@ -7194,23 +7245,6 @@
       "postedAt": ""
     },
     {
-      "id": "Successfactors-1466672533",
-      "title": "Senior User Researcher",
-      "company": "Atos International",
-      "location": "Coventry, GB",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://jobs.atos.net/job/Coventry-Senior-User-Researcher/1466672533/",
-      "source": "Successfactors",
-      "postedAt": ""
-    },
-    {
       "id": "Successfactors-1465765333",
       "title": "User Researcher",
       "company": "Atos International",
@@ -7224,6 +7258,23 @@
       ],
       "salary": "",
       "url": "https://jobs.atos.net/job/London-User-Researcher/1465765333/",
+      "source": "Successfactors",
+      "postedAt": ""
+    },
+    {
+      "id": "Successfactors-1466672533",
+      "title": "Senior User Researcher",
+      "company": "Atos International",
+      "location": "Coventry, GB",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://jobs.atos.net/job/Coventry-Senior-User-Researcher/1466672533/",
       "source": "Successfactors",
       "postedAt": ""
     },
@@ -7262,23 +7313,6 @@
       "postedAt": ""
     },
     {
-      "id": "Successfactors-1378255857",
-      "title": "UX researcher",
-      "company": "Wens",
-      "location": "NL",
-      "region": "US",
-      "state": "US",
-      "locationType": "onsite",
-      "seniority": "mid",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://jobs.werkenvoornederland.nl/job/UX-researcher/1378255857/",
-      "source": "Successfactors",
-      "postedAt": ""
-    },
-    {
       "id": "Successfactors-1458919200",
       "title": "Senior Design Researcher (Indefinite US Work Authorization Required)",
       "company": "Crown Equipment Corporation",
@@ -7292,6 +7326,23 @@
       ],
       "salary": "",
       "url": "https://us-careers.crown.com/job/New-Bremen-Senior-Design-Researcher-%28Indefinite-US-Work-Authorization-Required%29-OH-45869/1458919200/",
+      "source": "Successfactors",
+      "postedAt": ""
+    },
+    {
+      "id": "Successfactors-1378255857",
+      "title": "UX researcher",
+      "company": "Wens",
+      "location": "NL",
+      "region": "US",
+      "state": "US",
+      "locationType": "onsite",
+      "seniority": "mid",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://jobs.werkenvoornederland.nl/job/UX-researcher/1378255857/",
       "source": "Successfactors",
       "postedAt": ""
     },
@@ -7415,7 +7466,7 @@
       "postedAt": ""
     },
     {
-      "id": "Successfactors-1452590133",
+      "id": "Successfactors-1452590333",
       "title": "Usability Engineer",
       "company": "B. Braun Melsungen AG",
       "location": "Barcelona, B, ES, 08006",
@@ -7427,7 +7478,7 @@
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://jobs.bbraun.com/job/Barcelona-Usability-Engineer-B-08006/1452590133/",
+      "url": "https://jobs.bbraun.com/job/Barcelona-Usability-Engineer-B-08006/1452590333/",
       "source": "Successfactors",
       "postedAt": ""
     },
@@ -7449,6 +7500,23 @@
       "postedAt": ""
     },
     {
+      "id": "Successfactors-1379471557",
+      "title": "User Researcher (Senior)",
+      "company": "British Telecommunications Plc",
+      "location": "London, GB, E1 8EP",
+      "region": "UK & Ireland",
+      "state": "",
+      "locationType": "onsite",
+      "seniority": "senior",
+      "tags": [
+        "Qualitative"
+      ],
+      "salary": "",
+      "url": "https://jobs.bt.com/BT/job/London-User-Researcher-%28Senior%29-E1-8EP/1379471557/",
+      "source": "Successfactors",
+      "postedAt": ""
+    },
+    {
       "id": "Successfactors-1380339857",
       "title": "User Researcher (Senior) 12 Month Fixed Term Contract",
       "company": "British Telecommunications Plc",
@@ -7466,11 +7534,11 @@
       "postedAt": ""
     },
     {
-      "id": "Successfactors-1379471557",
-      "title": "User Researcher (Senior)",
-      "company": "British Telecommunications Plc",
-      "location": "London, GB, E1 8EP",
-      "region": "UK & Ireland",
+      "id": "Successfactors-1389663633",
+      "title": "Senior Professional, Human Factors Engineering, Flight Deck Design - (Pool Posting)",
+      "company": "Bombardier Inc.",
+      "location": "Dorval, Québec, CA, H4S 1Y9",
+      "region": "Canada",
       "state": "",
       "locationType": "onsite",
       "seniority": "senior",
@@ -7478,7 +7546,7 @@
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://jobs.bt.com/BT/job/London-User-Researcher-%28Senior%29-E1-8EP/1379471557/",
+      "url": "https://jobs.bombardier.com/job/Dorval-Senior-Professional%2C-Human-Factors-Engineering%2C-Flight-Deck-Design-%28Pool-Posting%29-Qu%C3%A9b-H4S-1Y9/1389663633/",
       "source": "Successfactors",
       "postedAt": ""
     },
@@ -7517,23 +7585,6 @@
       "postedAt": ""
     },
     {
-      "id": "Successfactors-1389663633",
-      "title": "Senior Professional, Human Factors Engineering, Flight Deck Design - (Pool Posting)",
-      "company": "Bombardier Inc.",
-      "location": "Dorval, Québec, CA, H4S 1Y9",
-      "region": "Canada",
-      "state": "",
-      "locationType": "onsite",
-      "seniority": "senior",
-      "tags": [
-        "Qualitative"
-      ],
-      "salary": "",
-      "url": "https://jobs.bombardier.com/job/Dorval-Senior-Professional%2C-Human-Factors-Engineering%2C-Flight-Deck-Design-%28Pool-Posting%29-Qu%C3%A9b-H4S-1Y9/1389663633/",
-      "source": "Successfactors",
-      "postedAt": ""
-    },
-    {
       "id": "Successfactors-1377523757",
       "title": "Service Design & UX Research Lead",
       "company": "Danfoss A/s",
@@ -7551,19 +7602,19 @@
       "postedAt": ""
     },
     {
-      "id": "Successfactors-1464717133",
-      "title": "Studierende Psychologie, Human Factors, Physik, o.ä. (w/m/d) - Praktikum (Köln)",
+      "id": "Successfactors-1461015233",
+      "title": "Studenten/innen der Fachrichtung Psychologie, Human Factors o. ä. (w/m/d) (Braunschweig)",
       "company": "Deutsches Zentrum Für Luft Und Raumfahrt",
-      "location": "Köln",
-      "region": "Europe",
-      "state": "",
+      "location": "Braunschweig",
+      "region": "US",
+      "state": "US",
       "locationType": "onsite",
       "seniority": "mid",
       "tags": [
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://jobs.dlr.de/job/K%C3%B6ln-Studierende-Psychologie%2C-Human-Factors%2C-Physik%2C-o_%C3%A4_-%28wmd%29-Praktikum/1464717133/",
+      "url": "https://jobs.dlr.de/job/Braunschweig-Studenteninnen-der-Fachrichtung-Psychologie%2C-Human-Factors-o_-%C3%A4_-%28wmd%29/1461015233/",
       "source": "Successfactors",
       "postedAt": ""
     },
@@ -7585,8 +7636,8 @@
       "postedAt": ""
     },
     {
-      "id": "Successfactors-1449869833",
-      "title": "Bachelorarbeit (w/m/d) - Studium der Psychologie, Human Factors, Physik, o.Ä. (Köln)",
+      "id": "Successfactors-1449837933",
+      "title": "Bachelorarbeit (w/m/d) - Studium der Psychologie, Human Factors, Physik o.Ä. (Köln)",
       "company": "Deutsches Zentrum Für Luft Und Raumfahrt",
       "location": "Köln",
       "region": "Europe",
@@ -7597,24 +7648,24 @@
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://jobs.dlr.de/job/K%C3%B6ln-Bachelorarbeit-%28wmd%29-Studium-der-Psychologie%2C-Human-Factors%2C-Physik%2C-o_%C3%84_/1449869833/",
+      "url": "https://jobs.dlr.de/job/K%C3%B6ln-Bachelorarbeit-%28wmd%29-Studium-der-Psychologie%2C-Human-Factors%2C-Physik-o_%C3%84_/1449837933/",
       "source": "Successfactors",
       "postedAt": ""
     },
     {
-      "id": "Successfactors-1461015233",
-      "title": "Studenten/innen der Fachrichtung Psychologie, Human Factors o. ä. (w/m/d) (Braunschweig)",
+      "id": "Successfactors-1464717133",
+      "title": "Studierende Psychologie, Human Factors, Physik, o.ä. (w/m/d) - Praktikum (Köln)",
       "company": "Deutsches Zentrum Für Luft Und Raumfahrt",
-      "location": "Braunschweig",
-      "region": "US",
-      "state": "US",
+      "location": "Köln",
+      "region": "Europe",
+      "state": "",
       "locationType": "onsite",
       "seniority": "mid",
       "tags": [
         "Qualitative"
       ],
       "salary": "",
-      "url": "https://jobs.dlr.de/job/Braunschweig-Studenteninnen-der-Fachrichtung-Psychologie%2C-Human-Factors-o_-%C3%A4_-%28wmd%29/1461015233/",
+      "url": "https://jobs.dlr.de/job/K%C3%B6ln-Studierende-Psychologie%2C-Human-Factors%2C-Physik%2C-o_%C3%A4_-%28wmd%29-Praktikum/1464717133/",
       "source": "Successfactors",
       "postedAt": ""
     },
